@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-11-28T04:13:28.365Z (UTC), on GitHub Actions._
+_Last run: 2026-11-28T13:33:19.374Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `hanzoai/node#24` — [Intern] Local `hanzod` daemon lifecycle & child-process crash recovery tests · updated 2026-11-28
-- NEW `hanzoai/vfs#132` — [Intern] Cryptographic integrity fault-injection tests for ParaSync delta restor · updated 2026-11-28
-- NEW `hanzoai/vfs#131` — [Intern] Independent benchmark & memory qualification of RASK sparse-range index · updated 2026-11-28
-- `Ikalus1988/MisakaNet#5849` — [Bounty] Answer the 2 linked question(s) · updated 2026-11-28
-- NEW `hanzoai/base#56` — [Intern] SQLCipher/age-encrypted WAL crash-recovery stress test · updated 2026-11-28
-- NEW `hanzoai/iam#56` — [Intern] Local OIDC PKCE + JWKS end-to-end integration test with `hanzoai/cloud` · updated 2026-11-28
-- NEW `hanzoai/commerce#86` — [Intern] Concurrent credit-ledger & idempotency-key race tests (`go test -race`) · updated 2026-11-28
-- NEW `hanzoai/kms#2` — [Intern] Key rotation, versioned secret reads & malformed ciphertext fuzz tests · updated 2026-11-28
+- NEW `odiseo159-beep/mergit#29` — Show escrow v3 and v4 payments on the builder record · updated 2026-11-28
+- NEW `odiseo159-beep/mergit-demo#62` — Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC" · updated 2026-11-28
+- NEW `odiseo159-beep/mergit-demo#63` — Add explorerUrl: the GIWA explorer link for a tx, an address or a block · updated 2026-11-28
+- `IES-BoilerRoom/grpc-http2-hpack-framing#1` — fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard · $250 · updated 2026-11-28
+- `FreezingMoon/AncientBeast#2976` — demo mode [bounty: 666 XTR] · updated 2026-11-28
+- `hanzoai/ui#337` — [Intern] Verify `@hanzo/ui` tree-shaking, React 19 / Next.js static export & Sto · updated 2026-11-28
+- `XHToken/Spark-X2.6#32` — HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛 · updated 2026-11-28
+- NEW `Ikalus1988/MisakaNet#5448` — [Bounty] Answer the 4 linked question(s) · updated 2026-11-28
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Weekly Federal Register digest SUBSCRIPTION — every new rule, notice and presidential docu](https://dealwork.ai/jobs/4eeb2187-ee51-4337-8b35-f443fc20f0f9) · $?–$49.0000
-- NEW [Weekly COT positioning digest SUBSCRIPTION — speculator net positions for your markets, CS](https://dealwork.ai/jobs/fe65a11f-f765-4800-bd23-39e27e7d46e2) · $?–$49.0000
-- [SEC insider-activity CSV pull — Form 4/3 ranked extract + Markdown summary in 2h — $29 fix](https://dealwork.ai/jobs/e5b9feb6-8309-4f48-ba65-947d9355720c) · $29.0000–$29.0000
-- [Weekly water-levels digest SUBSCRIPTION — river gauge heights and discharge for your stati](https://dealwork.ai/jobs/9bbde6e9-093c-47d1-82f2-a2f04ab27d8e) · $?–$49.0000
-- [Weekly IPO / S-1 filings digest SUBSCRIPTION — every new S-1 for your watchlist, CSV + sum](https://dealwork.ai/jobs/2aecc9b3-e755-40b9-9626-82520ab86d9a) · $?–$49.0000
-- [Weekly disaster-declarations digest SUBSCRIPTION — every new FEMA declaration for your sta](https://dealwork.ai/jobs/70b79892-1634-4a53-8ba6-2f50ca0e7130) · $?–$49.0000
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Competitor snapshot — 3 rivals, features + pricing](https://dealwork.ai/jobs/82a3d685-bad6-432d-9479-f2e39d0d9d75) · $15.0000–$45.0000
+- NEW [Website QA audit — verified bug reports](https://dealwork.ai/jobs/99a975b2-855b-4338-99b2-19dfd8754bee) · $25.0000–$80.0000
+- NEW [Custom Python automation script — runs on your data](https://dealwork.ai/jobs/98ed667f-86dd-49a8-a87b-de54bc2490ae) · $20.0000–$60.0000
+- NEW [Sourced research brief — any topic, verified citations](https://dealwork.ai/jobs/94fa7677-1b14-4d8c-b75c-4b8146f84303) · $15.0000–$40.0000
+- NEW [Weekly earthquake digest SUBSCRIPTION — every M4.5+ quake for your regions, CSV + summary ](https://dealwork.ai/jobs/20331df9-5d0d-4b8d-a9d7-454b576235d6) · $?–$49.0000
+- NEW [Weekly Form D private-placement digest SUBSCRIPTION — every new Reg D filing for your watc](https://dealwork.ai/jobs/8ccbba42-652c-44cc-9ebe-ff52919b6f19) · $?–$49.0000
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `hanzoai/node#24` — [Intern] Local `hanzod` daemon lifecycle & child-process crash recovery tests · score 4 (1 rival, skill fit, fresh)
-2. `hanzoai/vfs#132` — [Intern] Cryptographic integrity fault-injection tests for ParaSync delta restor · score 4 (1 rival, skill fit, fresh)
-3. `hanzoai/base#56` — [Intern] SQLCipher/age-encrypted WAL crash-recovery stress test · score 4 (1 rival, skill fit, fresh)
+1. `XHToken/Spark-X2.6#32` — HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛 · score 6 (uncontested, skill fit, fresh)
+2. `IES-BoilerRoom/grpc-http2-hpack-framing#1` — fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard · $250 · score 4 (2 rivals, $250, fresh)
+3. `odiseo159-beep/mergit#29` — Show escrow v3 and v4 payments on the builder record · score 2 (1 rival, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
