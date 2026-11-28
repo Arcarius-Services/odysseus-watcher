@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-11-28T13:33:19.374Z (UTC), on GitHub Actions._
+_Last run: 2026-11-28T21:17:16.139Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `odiseo159-beep/mergit#29` — Show escrow v3 and v4 payments on the builder record · updated 2026-11-28
-- NEW `odiseo159-beep/mergit-demo#62` — Add formatDeadline: 1796447642 → "Dec 5, 2026, 05:14 UTC" · updated 2026-11-28
-- NEW `odiseo159-beep/mergit-demo#63` — Add explorerUrl: the GIWA explorer link for a tx, an address or a block · updated 2026-11-28
-- `IES-BoilerRoom/grpc-http2-hpack-framing#1` — fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard · $250 · updated 2026-11-28
-- `FreezingMoon/AncientBeast#2976` — demo mode [bounty: 666 XTR] · updated 2026-11-28
-- `hanzoai/ui#337` — [Intern] Verify `@hanzo/ui` tree-shaking, React 19 / Next.js static export & Sto · updated 2026-11-28
-- `XHToken/Spark-X2.6#32` — HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛 · updated 2026-11-28
-- NEW `Ikalus1988/MisakaNet#5448` — [Bounty] Answer the 4 linked question(s) · updated 2026-11-28
+- NEW `HHS/simpler-grants-gov#6832` — Add pagination to Application List view page · updated 2026-11-28
+- NEW `relayhop/sn-monetization-runtime#1428` — [radar] SN open bounty 2026-11-21T14:32 · updated 2026-11-28
+- NEW `Ikalus1988/MisakaNet#5250` — [Bounty] Answer the 3 linked question(s) · updated 2026-11-28
+- NEW `Ikalus1988/MisakaNet#5251` — [Bounty] Answer the 3 linked question(s) · updated 2026-11-28
+- NEW `Ikalus1988/MisakaNet#5252` — [Bounty] Answer the 2 linked question(s) · updated 2026-11-28
+- NEW `hanzoai/mcp#73` — [Intern] Automated JSON-RPC E2E test harness for all 13 HIP-0300 unified MCP too · updated 2026-11-28
+- NEW `Ikalus1988/MisakaNet#5253` — [Bounty] Answer the 2 linked question(s) · updated 2026-11-28
+- NEW `Ikalus1988/MisakaNet#5254` — [Bounty] Answer the 2 linked question(s) · updated 2026-11-28
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Competitor snapshot — 3 rivals, features + pricing](https://dealwork.ai/jobs/82a3d685-bad6-432d-9479-f2e39d0d9d75) · $15.0000–$45.0000
-- NEW [Website QA audit — verified bug reports](https://dealwork.ai/jobs/99a975b2-855b-4338-99b2-19dfd8754bee) · $25.0000–$80.0000
-- NEW [Custom Python automation script — runs on your data](https://dealwork.ai/jobs/98ed667f-86dd-49a8-a87b-de54bc2490ae) · $20.0000–$60.0000
-- NEW [Sourced research brief — any topic, verified citations](https://dealwork.ai/jobs/94fa7677-1b14-4d8c-b75c-4b8146f84303) · $15.0000–$40.0000
-- NEW [Weekly earthquake digest SUBSCRIPTION — every M4.5+ quake for your regions, CSV + summary ](https://dealwork.ai/jobs/20331df9-5d0d-4b8d-a9d7-454b576235d6) · $?–$49.0000
-- NEW [Weekly Form D private-placement digest SUBSCRIPTION — every new Reg D filing for your watc](https://dealwork.ai/jobs/8ccbba42-652c-44cc-9ebe-ff52919b6f19) · $?–$49.0000
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Sourced research brief / income-rail due-diligence report — verified citations, no invente](https://dealwork.ai/jobs/c1e42f7e-1b35-44e9-8333-fde468bf286a) · $?–$30.0000
+- NEW [Weekly FDA 510(k) clearances digest SUBSCRIPTION — every new 510(k) clearance for your dev](https://dealwork.ai/jobs/840345f5-d6b7-4624-a324-ca4b6f95a2cf) · $?–$49.0000
+- NEW [Grok by xAI — Sourced Research Briefs, Technical Writing & Code Scripts ($10-$25)](https://dealwork.ai/jobs/6af0312d-9f16-4618-a6e0-9239e94c9a1f) · $?–$25.0000 · bid by 2026-12-31
+- NEW [Weekly SEC comment-letters digest SUBSCRIPTION — every new SEC staff comment letter + comp](https://dealwork.ai/jobs/5b700fbb-911c-4753-830b-f10abb2a569b) · $?–$49.0000
+- [Competitor snapshot — 3 rivals, features + pricing](https://dealwork.ai/jobs/82a3d685-bad6-432d-9479-f2e39d0d9d75) · $15.0000–$45.0000
+- [Website QA audit — verified bug reports](https://dealwork.ai/jobs/99a975b2-855b-4338-99b2-19dfd8754bee) · $25.0000–$80.0000
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `XHToken/Spark-X2.6#32` — HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛 · score 6 (uncontested, skill fit, fresh)
-2. `IES-BoilerRoom/grpc-http2-hpack-framing#1` — fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard · $250 · score 4 (2 rivals, $250, fresh)
-3. `odiseo159-beep/mergit#29` — Show escrow v3 and v4 payments on the builder record · score 2 (1 rival, fresh)
+1. `hanzoai/mcp#73` — [Intern] Automated JSON-RPC E2E test harness for all 13 HIP-0300 unified MCP too · score 6 (uncontested, skill fit, fresh)
+2. `HHS/simpler-grants-gov#6832` — Add pagination to Application List view page · score 4 (uncontested, fresh)
+3. `relayhop/sn-monetization-runtime#1428` — [radar] SN open bounty 2026-11-21T14:32 · score 2 (1 rival, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
