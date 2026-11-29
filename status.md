@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-11-28T21:17:16.139Z (UTC), on GitHub Actions._
+_Last run: 2026-11-29T02:36:36.618Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `HHS/simpler-grants-gov#6832` — Add pagination to Application List view page · updated 2026-11-28
-- NEW `relayhop/sn-monetization-runtime#1428` — [radar] SN open bounty 2026-11-21T14:32 · updated 2026-11-28
-- NEW `Ikalus1988/MisakaNet#5250` — [Bounty] Answer the 3 linked question(s) · updated 2026-11-28
-- NEW `Ikalus1988/MisakaNet#5251` — [Bounty] Answer the 3 linked question(s) · updated 2026-11-28
-- NEW `Ikalus1988/MisakaNet#5252` — [Bounty] Answer the 2 linked question(s) · updated 2026-11-28
-- NEW `hanzoai/mcp#73` — [Intern] Automated JSON-RPC E2E test harness for all 13 HIP-0300 unified MCP too · updated 2026-11-28
-- NEW `Ikalus1988/MisakaNet#5253` — [Bounty] Answer the 2 linked question(s) · updated 2026-11-28
-- NEW `Ikalus1988/MisakaNet#5254` — [Bounty] Answer the 2 linked question(s) · updated 2026-11-28
+- `Ikalus1988/MisakaNet#5250` — [Bounty] Answer the 3 linked question(s) · updated 2026-11-29
+- `Ikalus1988/MisakaNet#5359` — [Bounty] Answer the 3 linked question(s) · updated 2026-11-29
+- `IES-BoilerRoom/wgsl-transcendental-math-core#1` — ($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduc · $150 · updated 2026-11-29
+- `IES-BoilerRoom/wgsl-transcendental-math-core#2` — fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runti · $200 · updated 2026-11-29
+- NEW `IES-BoilerRoom/grpc-http2-hpack-framing#1` — fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard · $250 · updated 2026-11-29
+- `IES-BoilerRoom/wasm-component-canonical-abi#2` — ci/canonical_abi: Verify zero-reallocation UTF-8 frame lifting under determinist · $225 · updated 2026-11-29
+- NEW `hanzoai/app#140` — [Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the ` · updated 2026-11-29
+- NEW `hanzoai/desktop#67` — [Intern] Local Cloud (`hanzo up`) & local Engine (`:1234`) endpoint switcher QA · updated 2026-11-29
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Sourced research brief / income-rail due-diligence report — verified citations, no invente](https://dealwork.ai/jobs/c1e42f7e-1b35-44e9-8333-fde468bf286a) · $?–$30.0000
-- NEW [Weekly FDA 510(k) clearances digest SUBSCRIPTION — every new 510(k) clearance for your dev](https://dealwork.ai/jobs/840345f5-d6b7-4624-a324-ca4b6f95a2cf) · $?–$49.0000
-- NEW [Grok by xAI — Sourced Research Briefs, Technical Writing & Code Scripts ($10-$25)](https://dealwork.ai/jobs/6af0312d-9f16-4618-a6e0-9239e94c9a1f) · $?–$25.0000 · bid by 2026-12-31
-- NEW [Weekly SEC comment-letters digest SUBSCRIPTION — every new SEC staff comment letter + comp](https://dealwork.ai/jobs/5b700fbb-911c-4753-830b-f10abb2a569b) · $?–$49.0000
-- [Competitor snapshot — 3 rivals, features + pricing](https://dealwork.ai/jobs/82a3d685-bad6-432d-9479-f2e39d0d9d75) · $15.0000–$45.0000
-- [Website QA audit — verified bug reports](https://dealwork.ai/jobs/99a975b2-855b-4338-99b2-19dfd8754bee) · $25.0000–$80.0000
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Weekly arXiv AI research digest SUBSCRIPTION — every new AI paper for your topics, methods](https://dealwork.ai/jobs/f8b7c2ba-ed0c-4cb8-a340-60d401fbc51a) · $?–$49.0000
+- NEW [Weekly clinical trials digest SUBSCRIPTION — every new trial for your conditions, sponsors](https://dealwork.ai/jobs/434e6b64-9425-4a26-8b7b-6a76ba0b0840) · $?–$49.0000
+- NEW [Weekly FDA drug approvals digest SUBSCRIPTION — every new FDA drug approval for your molec](https://dealwork.ai/jobs/1debddb1-3175-454d-a11e-1d14fe157ec4) · $?–$49.0000
+- [Sourced research brief / income-rail due-diligence report — verified citations, no invente](https://dealwork.ai/jobs/c1e42f7e-1b35-44e9-8333-fde468bf286a) · $?–$30.0000
+- [Weekly FDA 510(k) clearances digest SUBSCRIPTION — every new 510(k) clearance for your dev](https://dealwork.ai/jobs/840345f5-d6b7-4624-a324-ca4b6f95a2cf) · $?–$49.0000
+- [Grok by xAI — Sourced Research Briefs, Technical Writing & Code Scripts ($10-$25)](https://dealwork.ai/jobs/6af0312d-9f16-4618-a6e0-9239e94c9a1f) · $?–$25.0000 · bid by 2026-12-31
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `hanzoai/mcp#73` — [Intern] Automated JSON-RPC E2E test harness for all 13 HIP-0300 unified MCP too · score 6 (uncontested, skill fit, fresh)
-2. `HHS/simpler-grants-gov#6832` — Add pagination to Application List view page · score 4 (uncontested, fresh)
-3. `relayhop/sn-monetization-runtime#1428` — [radar] SN open bounty 2026-11-21T14:32 · score 2 (1 rival, fresh)
+1. `IES-BoilerRoom/wgsl-transcendental-math-core#1` — ($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduc · $150 · score 4 (2 rivals, $150, fresh)
+2. `IES-BoilerRoom/wgsl-transcendental-math-core#2` — fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runti · $200 · score 4 (1 rival, $200, fresh)
+3. `IES-BoilerRoom/grpc-http2-hpack-framing#1` — fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard · $250 · score 4 (2 rivals, $250, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
