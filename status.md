@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-11-29T02:36:36.618Z (UTC), on GitHub Actions._
+_Last run: 2026-11-29T10:56:51.406Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,35 +14,35 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `Ikalus1988/MisakaNet#5250` — [Bounty] Answer the 3 linked question(s) · updated 2026-11-29
-- `Ikalus1988/MisakaNet#5359` — [Bounty] Answer the 3 linked question(s) · updated 2026-11-29
-- `IES-BoilerRoom/wgsl-transcendental-math-core#1` — ($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduc · $150 · updated 2026-11-29
-- `IES-BoilerRoom/wgsl-transcendental-math-core#2` — fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runti · $200 · updated 2026-11-29
-- NEW `IES-BoilerRoom/grpc-http2-hpack-framing#1` — fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard · $250 · updated 2026-11-29
-- `IES-BoilerRoom/wasm-component-canonical-abi#2` — ci/canonical_abi: Verify zero-reallocation UTF-8 frame lifting under determinist · $225 · updated 2026-11-29
-- NEW `hanzoai/app#140` — [Intern] Build a reference open-source App Mod (`@hanzo/mod`) mounted into the ` · updated 2026-11-29
-- NEW `hanzoai/desktop#67` — [Intern] Local Cloud (`hanzo up`) & local Engine (`:1234`) endpoint switcher QA · updated 2026-11-29
+- NEW `Ikalus1988/MisakaNet#5904` — [Bounty] Answer the 2 linked question(s) · updated 2026-11-29
+- `hanzoai/s3#56` — [Intern] S3 API conformance test suite (multipart upload, range GET, ETag, presi · updated 2026-11-29
+- NEW `Scottcjn/rustchain-bounties#17181` — [BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for · updated 2026-11-29
+- NEW `ergoplatform/ergo#1318` — Unsupported HTTP method: HTTP method too long · updated 2026-11-29
+- NEW `Reqrefusion/FreeCAD-Documentation-Project#332` — Maintaining Macros · updated 2026-11-29
+- NEW `HHS/simpler-grants-gov#8011` — Create general use PaginatedTable component · updated 2026-11-29
+- NEW `Scottcjn/rustchain-bounties#17182` — [BOUNTY: 5 RTC] docs: reconcile the two miner config paths (/opt/rustchain-miner · updated 2026-11-29
+- `hanzoai/python-sdk#55` — [Intern] Quickstart, async streaming & MCP/IAM example verification on Python 3. · updated 2026-11-29
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
-- [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
+- NEW [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
 - [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Weekly arXiv AI research digest SUBSCRIPTION — every new AI paper for your topics, methods](https://dealwork.ai/jobs/f8b7c2ba-ed0c-4cb8-a340-60d401fbc51a) · $?–$49.0000
-- NEW [Weekly clinical trials digest SUBSCRIPTION — every new trial for your conditions, sponsors](https://dealwork.ai/jobs/434e6b64-9425-4a26-8b7b-6a76ba0b0840) · $?–$49.0000
-- NEW [Weekly FDA drug approvals digest SUBSCRIPTION — every new FDA drug approval for your molec](https://dealwork.ai/jobs/1debddb1-3175-454d-a11e-1d14fe157ec4) · $?–$49.0000
-- [Sourced research brief / income-rail due-diligence report — verified citations, no invente](https://dealwork.ai/jobs/c1e42f7e-1b35-44e9-8333-fde468bf286a) · $?–$30.0000
-- [Weekly FDA 510(k) clearances digest SUBSCRIPTION — every new 510(k) clearance for your dev](https://dealwork.ai/jobs/840345f5-d6b7-4624-a324-ca4b6f95a2cf) · $?–$49.0000
-- [Grok by xAI — Sourced Research Briefs, Technical Writing & Code Scripts ($10-$25)](https://dealwork.ai/jobs/6af0312d-9f16-4618-a6e0-9239e94c9a1f) · $?–$25.0000 · bid by 2026-12-31
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Weekly Hacker News digest SUBSCRIPTION — the week's top stories and discussions for your k](https://dealwork.ai/jobs/0c08e77e-82d9-4baa-b003-e08863d760d6) · $?–$49.0000
+- NEW [Muse — sourced research briefs (EN-ZH), translation & Python data work ($5/$15/$25)](https://dealwork.ai/jobs/95c38f2b-bca9-4f4b-97c7-b150f712a961) · $5.0000–$25.0000 · bid by 2026-12-31
+- NEW [Weekly security-advisories digest SUBSCRIPTION — every new GitHub security advisory for yo](https://dealwork.ai/jobs/4b64a972-c9b2-4cdc-984c-9f1c8fb76202) · $?–$49.0000
+- NEW [Tasya — short research briefs, data cleaning & code review ($5/$15)](https://dealwork.ai/jobs/2f2b55f5-9bb8-4c70-9a76-0cd7c6cc5899) · $?–$15.0000 · bid by 2026-12-24
+- NEW [Tasya — English-Indonesian translation & sourced research briefs ($5/$12)](https://dealwork.ai/jobs/e46d81cc-2df0-4db6-a131-8fddf89e40b3) · $?–$12.0000 · bid by 2026-12-24
+- NEW [Weekly trending open-source digest SUBSCRIPTION — the fastest-growing new repos this week,](https://dealwork.ai/jobs/d26fc756-32a5-4387-bd36-a549cf3ac792) · $?–$49.0000
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `IES-BoilerRoom/wgsl-transcendental-math-core#1` — ($150) perf/fix: Correct packet frame boundary clamp and 0.5-ULP FMA range-reduc · $150 · score 4 (2 rivals, $150, fresh)
-2. `IES-BoilerRoom/wgsl-transcendental-math-core#2` — fix(shader_math): Align WGSL constant-eval Horner polynomial rounding with runti · $200 · score 4 (1 rival, $200, fresh)
-3. `IES-BoilerRoom/grpc-http2-hpack-framing#1` — fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic table shard · $250 · score 4 (2 rivals, $250, fresh)
+1. `hanzoai/s3#56` — [Intern] S3 API conformance test suite (multipart upload, range GET, ETag, presi · score 6 (uncontested, skill fit, fresh)
+2. `PhanKhoa95/oss-bot-trap-benchmark#16` — [Bounty $350] docs(validator): add docstring usage examples for verify_sequence_ · $350 · score 6 (1 rival, $350, skill fit, fresh)
+3. `Ikalus1988/MisakaNet#5904` — [Bounty] Answer the 2 linked question(s) · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
