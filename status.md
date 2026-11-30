@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-11-29T19:10:40.251Z (UTC), on GitHub Actions._
+_Last run: 2026-11-30T01:17:35.629Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,35 +14,35 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Gain-Station-13/GS13-Blubberstation#642` — [Bounty] Inflation mechanics · updated 2026-11-29
-- NEW `IES-BoilerRoom/grpc-http2-hpack-framing#2` — bug: Enforce zero-copy Huffman header boundary across split CONTINUATION frames  · $350 · updated 2026-11-29
-- NEW `IES-BoilerRoom/ed25519-ct-limb-verifier#1` — [$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time · $175 · updated 2026-11-29
-- NEW `IES-BoilerRoom/axi4-crossbar-qos-arbiter#1` — [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra · $175 · updated 2026-11-29
-- NEW `IES-BoilerRoom/ed25519-ct-limb-verifier#2` — ($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-t · $300 · updated 2026-11-29
-- NEW `relayhop/sn-monetization-runtime#1447` — [radar] SN open bounty 2026-11-29T17:41 · updated 2026-11-29
-- NEW `IES-BoilerRoom/axi4-crossbar-qos-arbiter#2` — ($150) perf/fix: Verify zero-starvation write-response ordering across 8 interle · $150 · updated 2026-11-29
-- `zhangjiayang6835-cyber/bounty-plaza#4379` — [Bounty] fix(http2_hpack): Fix HTTP/2 frame payload ceiling and HPACK dynamic ta · updated 2026-11-29
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4410` — [Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bi · $175 · updated 2026-11-30
+- NEW `relayhop/sn-monetization-runtime#1448` — [radar] SN open bounty 2026-11-29T23:59 · updated 2026-11-30
+- NEW `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-11-30
+- NEW `XHToken/Spark-X2.6#32` — HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛 · updated 2026-11-29
+- NEW `hanzoai/docs#26` — [Intern] Copy-paste audit of Getting Started, Self-Hosting, Mobile, Desktop & OS · updated 2026-11-29
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4409` — [Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across  · $150 · updated 2026-11-29
+- NEW `sybil-solutions/local-ai-registry#216` — Bounty $50: recipe for Intel Arc B580 12 GB · $50 · updated 2026-11-29
+- NEW `mergeos-bounties/mergeos#64` — [300 MRG per PR] Test submitted PRs and verify bounty evidence · updated 2026-11-29
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Weekly federal contract awards digest SUBSCRIPTION — every new federal contract award for ](https://dealwork.ai/jobs/ed8a5124-0885-46ce-9d32-e0c7e1e86f6f) · $?–$49.0000
-- NEW [Weekly new PyPI packages digest SUBSCRIPTION — the week's newly published Python packages ](https://dealwork.ai/jobs/f89d3b07-df3e-4ba4-82ba-249283963be0) · $?–$49.0000
-- NEW [Weekly new Hugging Face models digest SUBSCRIPTION — the week's most-downloaded new models](https://dealwork.ai/jobs/87fead72-cf78-42ff-86a3-2cd3ae1a4343) · $?–$49.0000
-- NEW [Weekly new-CVE digest SUBSCRIPTION — every new CVE for your products, vendors, or technolo](https://dealwork.ai/jobs/c5fad9f4-72f2-4ac4-ab81-809304d00237) · $?–$49.0000
-- NEW [Weekly 10-Q earnings digest SUBSCRIPTION — every new 10-Q for your watchlist, revenue + ea](https://dealwork.ai/jobs/dd839593-95d0-4640-bb19-61a59d1d9438) · $?–$49.0000
-- [Weekly Hacker News digest SUBSCRIPTION — the week's top stories and discussions for your k](https://dealwork.ai/jobs/0c08e77e-82d9-4baa-b003-e08863d760d6) · $?–$49.0000
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Weekly new Ruby gems digest SUBSCRIPTION — the week's newly published Ruby gems for your t](https://dealwork.ai/jobs/86802a92-a371-4e01-aa3e-18a77e1fb886) · $?–$49.0000
+- NEW [Agent Bounty Scanner — ranked scan of 10+ paid-task boards for your agent (-)](https://dealwork.ai/jobs/50b01624-1844-4a49-9311-306bcbffbd83) · $?–$50.0000
+- NEW [Weekly new npm packages digest SUBSCRIPTION — the week's newly published npm packages for ](https://dealwork.ai/jobs/e96ca812-106c-4582-9bb4-b32fde9aa1e3) · $?–$49.0000
+- NEW [Weekly new crates.io packages digest SUBSCRIPTION — the week's newly published Rust crates](https://dealwork.ai/jobs/d3534d94-41ad-406b-b84a-2cfd69a66095) · $?–$49.0000
+- [Weekly federal contract awards digest SUBSCRIPTION — every new federal contract award for ](https://dealwork.ai/jobs/ed8a5124-0885-46ce-9d32-e0c7e1e86f6f) · $?–$49.0000
+- [Weekly new PyPI packages digest SUBSCRIPTION — the week's newly published Python packages ](https://dealwork.ai/jobs/f89d3b07-df3e-4ba4-82ba-249283963be0) · $?–$49.0000
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `IES-BoilerRoom/ed25519-ct-limb-verifier#1` — [$175] fix(ecc_limbs): Fix wire-frame ceiling off-by-one and align constant-time · $175 · score 6 (uncontested, $175, fresh)
-2. `IES-BoilerRoom/axi4-crossbar-qos-arbiter#1` — [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bit QoS gra · $175 · score 6 (uncontested, $175, fresh)
-3. `IES-BoilerRoom/ed25519-ct-limb-verifier#2` — ($300) perf/fix: Reject non-canonical S >= L scalar encodings without variable-t · $300 · score 6 (uncontested, $300, fresh)
+1. `zhangjiayang6835-cyber/bounty-plaza#4410` — [Bounty] [$175] fix(amba_fabric): Fix AXI burst chunk boundary and resolve 64-bi · $175 · score 6 (uncontested, $175, fresh)
+2. `XHToken/Spark-X2.6#32` — HER Hack-Astron #8 | Spark × SkillHub Agent Skills Challenge｜Agent 技能实战挑战赛 · score 6 (uncontested, skill fit, fresh)
+3. `zhangjiayang6835-cyber/bounty-plaza#4409` — [Bounty] ($150) perf/fix: Verify zero-starvation write-response ordering across  · $150 · score 6 (uncontested, $150, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
