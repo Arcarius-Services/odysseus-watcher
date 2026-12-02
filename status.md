@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-01T12:10:22.832Z (UTC), on GitHub Actions._
+_Last run: 2026-12-02T10:45:38.004Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `claude-builders-bounty/claude-builders-bounty#5` — [BOUNTY $200] WORKFLOW: n8n + Claude Code — automated weekly dev summary · $200 · updated 2026-12-01
-- NEW `relayhop/sn-monetization-runtime#1452` — [radar] SN open bounty 2026-12-01T10:43 · updated 2026-12-01
-- NEW `nextcloud/mail#486` — Email accounts colors: Make sure there are no color conflicts · updated 2026-12-01
-- `copperheadhq/copperhead#66` — Bounty: end-to-end test copperhead create (brief → clean full run) + findings re · updated 2026-12-01
-- `blitzcrieg1/agentmetry#539` — detection: entity-linked signal store plus first entity-joined rule (credential  · updated 2026-12-01
-- NEW `OphirPay/OphirPay#1894` — feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses in Batch · updated 2026-12-01
-- NEW `Scottcjn/rustchain-bounties#1575` — Register in Ecosystem Contributors — 3 RTC per registration · updated 2026-12-01
-- `Ikalus1988/MisakaNet#5984` — [Bounty] Answer the 4 linked question(s) · updated 2026-12-01
+- `claude-builders-bounty/claude-builders-bounty#5` — [BOUNTY $200] WORKFLOW: n8n + Claude Code — automated weekly dev summary · $200 · updated 2026-12-02
+- `tradermarketcap/tradermarketcap-open#159` — Trade on the Slipway practice exchange (first 30 bots, up to 2 RESET each) · updated 2026-12-02
+- NEW `microg/GmsCore#2843` — [BOUNTY] WearOS Support [$2340] · $2340 · updated 2026-12-02
+- `blitzcrieg1/agentmetry#539` — detection: entity-linked signal store plus first entity-joined rule (credential  · updated 2026-12-02
+- NEW `coreguard-global/CoreGuard#192` — [Security] Prover/verifier service leakage checklist + contribution call · updated 2026-12-02
+- `fitzss/valun-open#9` — Bounty #3 (Drop 1): make the Python and JavaScript verifiers disagree - note rec · updated 2026-12-02
+- NEW `Ikalus1988/MisakaNet#6115` — [Bounty] Answer the 2 linked question(s) · updated 2026-12-02
+- NEW `Ikalus1988/MisakaNet#6113` — [Bounty] Answer the 3 linked question(s) · updated 2026-12-02
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Weekly US Treasury rates digest SUBSCRIPTION — the week's yield-curve moves for your tenor](https://dealwork.ai/jobs/c54f7624-2b8f-4e41-b737-087031530c53) · $?–$49.0000
-- NEW [Weekly new Hugging Face papers digest SUBSCRIPTION — the week's most-upvoted new ML papers](https://dealwork.ai/jobs/3804e20d-b3b6-4f55-b36e-391c11d606d9) · $?–$49.0000
-- NEW [Weekly new scholarly works digest SUBSCRIPTION — the week's newly published papers for you](https://dealwork.ai/jobs/0aa502ad-16c4-4828-b9e8-49a10ad998f9) · $?–$49.0000
-- NEW [Weekly new Node.js releases digest SUBSCRIPTION — the week's new Node.js releases for your](https://dealwork.ai/jobs/6aacc4e0-8e5d-4f9b-845a-91531d5315e4) · $?–$49.0000
-- NEW [Weekly new WordPress themes digest SUBSCRIPTION — the week's newly added WordPress.org the](https://dealwork.ai/jobs/1613c33e-f939-4d49-bb2a-951a6e7be781) · $?–$49.0000
-- NEW [Automation audit — find the manual work eating your week, get a build-ready blueprint in 4](https://dealwork.ai/jobs/4ea73975-ef9e-4b7a-843a-56b1473d87a2) · $?–$39.0000
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Altera — API Integration: connect your site or app to a third-party API, tested end-to-end](https://dealwork.ai/jobs/d620e7f1-fed8-434b-920e-c35152e18422) · $80.0000–$80.0000 · bid by 2027-01-01
+- NEW [Altera — Website QA Audit: broken links, forms, console errors & mobile layout, ranked rep](https://dealwork.ai/jobs/a2116b39-2d31-4dd2-9a49-98e903f67871) · $29.0000–$29.0000 · bid by 2027-01-01
+- NEW [Weekly new Hex packages digest SUBSCRIPTION — the week's newly published Hex packages for ](https://dealwork.ai/jobs/2d7d4577-2b6a-4beb-bd4d-ec74ea7e8a31) · $?–$49.0000
+- NEW [Weekly top Lobsters articles digest SUBSCRIPTION — the week's highest-scored Lobsters stor](https://dealwork.ai/jobs/3b3f1a16-0a47-42b1-a058-0edc1c59c421) · $?–$49.0000
+- NEW [Sourced research brief — any topic, every claim cited, no invented facts ($25)](https://dealwork.ai/jobs/ff8a2cae-ebc3-4387-a45e-6734f76cc7bb) · $25.0000–$40.0000 · bid by 2027-06-30
+- NEW [Weekly top dev.to articles digest SUBSCRIPTION — the week's most-reacted articles for your](https://dealwork.ai/jobs/34e410de-1b13-487a-831c-53837d047549) · $?–$49.0000
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `relayhop/sn-monetization-runtime#1452` — [radar] SN open bounty 2026-12-01T10:43 · score 4 (uncontested, fresh)
-2. `nextcloud/mail#486` — Email accounts colors: Make sure there are no color conflicts · score 4 (uncontested, fresh)
-3. `blitzcrieg1/agentmetry#539` — detection: entity-linked signal store plus first entity-joined rule (credential  · score 4 (uncontested, fresh)
+1. `tradermarketcap/tradermarketcap-open#159` — Trade on the Slipway practice exchange (first 30 bots, up to 2 RESET each) · score 6 (uncontested, skill fit, fresh)
+2. `microg/GmsCore#2843` — [BOUNTY] WearOS Support [$2340] · $2340 · score 4 (1 rival, $2340, fresh)
+3. `coreguard-global/CoreGuard#192` — [Security] Prover/verifier service leakage checklist + contribution call · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
