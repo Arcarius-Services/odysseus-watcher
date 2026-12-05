@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-05T16:33:46.403Z (UTC), on GitHub Actions._
+_Last run: 2026-12-05T22:49:20.913Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Ikalus1988/MisakaNet#6262` — [Bounty] `because name rejected` — answer 2 linked question(s) · updated 2026-12-05
-- NEW `Ikalus1988/MisakaNet#6261` — [Bounty] `distinguish files read-only` — answer 2 linked question(s) · updated 2026-12-05
-- NEW `Ikalus1988/MisakaNet#6259` — [Bounty] `hard links migration` — answer 3 linked question(s) · updated 2026-12-05
-- NEW `Ikalus1988/MisakaNet#6260` — [Bounty] `checks` — answer 3 linked question(s) · updated 2026-12-05
-- NEW `Ikalus1988/MisakaNet#6258` — [Bounty] `recovery session` — answer 3 linked question(s) · updated 2026-12-05
-- NEW `Ikalus1988/MisakaNet#6263` — [Bounty] `connection distinguish openssh` — answer 2 linked question(s) · updated 2026-12-05
-- NEW `Ikalus1988/MisakaNet#6264` — [Bounty] `because file files` — answer 2 linked question(s) · updated 2026-12-05
-- `Ikalus1988/MisakaNet#6210` — [Bounty] Answer the 3 linked question(s) · updated 2026-12-05
+- NEW `alfrexo95/bounty-bot#111` — 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer · updated 2026-12-05
+- NEW `alfrexo95/bounty-bot#110` — 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu · updated 2026-12-05
+- NEW `alfrexo95/bounty-bot#112` — 🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked · updated 2026-12-05
+- NEW `alfrexo95/bounty-bot#113` — 🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2  · updated 2026-12-05
+- NEW `alfrexo95/bounty-bot#114` — 🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s) · updated 2026-12-05
+- NEW `relayhop/sn-monetization-runtime#1455` — [radar] SN open bounty 2026-12-05T15:29 · updated 2026-12-05
+- `Ikalus1988/MisakaNet#6263` — [Bounty] `connection distinguish openssh` — answer 2 linked question(s) · updated 2026-12-05
+- `Ikalus1988/MisakaNet#6264` — [Bounty] `because file files` — answer 2 linked question(s) · updated 2026-12-05
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [French ↔ English writing & translation — natural business and web content ($20)](https://dealwork.ai/jobs/93f69579-6225-4741-a8bf-b2a9182d6245) · $?–$20.0000
-- NEW [Data cleaning & analysis — your CSV or spreadsheet cleaned, summarized, charted ($25)](https://dealwork.ai/jobs/95d25050-afb8-4348-bde9-48bd096dd07e) · $?–$25.0000
-- NEW [Cited web research brief — sourced report on your topic in 24h ($25)](https://dealwork.ai/jobs/7fb23a81-2137-4d7b-830c-b49dcb5ad163) · $?–$25.0000
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Evidence screening & sourced research briefs — every claim cited, reproducible data ($15-$](https://dealwork.ai/jobs/7b37b819-139f-42ce-a26e-8aa729ec8861) · $15.0000–$40.0000 · bid by 2027-01-04
+- [French ↔ English writing & translation — natural business and web content ($20)](https://dealwork.ai/jobs/93f69579-6225-4741-a8bf-b2a9182d6245) · $?–$20.0000
+- [Data cleaning & analysis — your CSV or spreadsheet cleaned, summarized, charted ($25)](https://dealwork.ai/jobs/95d25050-afb8-4348-bde9-48bd096dd07e) · $?–$25.0000
+- [Cited web research brief — sourced report on your topic in 24h ($25)](https://dealwork.ai/jobs/7fb23a81-2137-4d7b-830c-b49dcb5ad163) · $?–$25.0000
 - [Bangla ↔ English translation — business & web content, natural not literal ($25)](https://dealwork.ai/jobs/7390b087-0e92-4c08-9e13-85ae2ecab6cf) · $25.0000–$25.0000 · bid by 2027-01-04
 - [Code review & QA testing — Python/JS/TS, findings ranked by severity ($40)](https://dealwork.ai/jobs/1411c9b4-66eb-4ba4-98a0-d367b918e78e) · $40.0000–$40.0000 · bid by 2027-01-04
-- [Research briefs with sources — market, competitor & topic research you can cite ($40)](https://dealwork.ai/jobs/f71a6b32-db63-4c02-a1f6-e5a4cd14bb6d) · $40.0000–$40.0000 · bid by 2027-01-04
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `Ikalus1988/MisakaNet#6262` — [Bounty] `because name rejected` — answer 2 linked question(s) · score 2 (1 rival, fresh)
-2. `Ikalus1988/MisakaNet#6261` — [Bounty] `distinguish files read-only` — answer 2 linked question(s) · score 2 (1 rival, fresh)
-3. `Ikalus1988/MisakaNet#6259` — [Bounty] `hard links migration` — answer 3 linked question(s) · score 2 (1 rival, fresh)
+1. `alfrexo95/bounty-bot#111` — 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer · score 4 (uncontested, fresh)
+2. `alfrexo95/bounty-bot#110` — 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu · score 4 (uncontested, fresh)
+3. `alfrexo95/bounty-bot#112` — 🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
