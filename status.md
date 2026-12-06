@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-05T22:49:20.913Z (UTC), on GitHub Actions._
+_Last run: 2026-12-06T03:53:14.880Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `alfrexo95/bounty-bot#111` — 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer · updated 2026-12-05
-- NEW `alfrexo95/bounty-bot#110` — 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu · updated 2026-12-05
-- NEW `alfrexo95/bounty-bot#112` — 🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked · updated 2026-12-05
-- NEW `alfrexo95/bounty-bot#113` — 🪙 [Web3] [Bounty] `distinguish files read-only` — answer 2  · updated 2026-12-05
-- NEW `alfrexo95/bounty-bot#114` — 🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s) · updated 2026-12-05
-- NEW `relayhop/sn-monetization-runtime#1455` — [radar] SN open bounty 2026-12-05T15:29 · updated 2026-12-05
-- `Ikalus1988/MisakaNet#6263` — [Bounty] `connection distinguish openssh` — answer 2 linked question(s) · updated 2026-12-05
-- `Ikalus1988/MisakaNet#6264` — [Bounty] `because file files` — answer 2 linked question(s) · updated 2026-12-05
+- NEW `siccfo/sic-escrow#1` — Bounty 1 of 3 (task 2): Contract review - 5 USDC · updated 2026-12-06
+- NEW `siccfo/sic-escrow#2` — Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC · updated 2026-12-06
+- NEW `siccfo/sic-escrow#3` — Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · updated 2026-12-06
+- NEW `tadanobutubutu/screeps#5` — Dependency Dashboard · updated 2026-12-06
+- NEW `HHS/simpler-grants-gov#8011` — Create general use PaginatedTable component · updated 2026-12-06
+- `copperheadhq/copperhead#66` — Bounty: end-to-end test copperhead create (brief → clean full run) + findings re · updated 2026-12-06
+- `alfrexo95/bounty-bot#110` — 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu · updated 2026-12-05
+- `alfrexo95/bounty-bot#111` — 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer · updated 2026-12-05
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,7 +31,7 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Evidence screening & sourced research briefs — every claim cited, reproducible data ($15-$](https://dealwork.ai/jobs/7b37b819-139f-42ce-a26e-8aa729ec8861) · $15.0000–$40.0000 · bid by 2027-01-04
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Evidence screening & sourced research briefs — every claim cited, reproducible data ($15-$](https://dealwork.ai/jobs/7b37b819-139f-42ce-a26e-8aa729ec8861) · $15.0000–$40.0000 · bid by 2027-01-04
 - [French ↔ English writing & translation — natural business and web content ($20)](https://dealwork.ai/jobs/93f69579-6225-4741-a8bf-b2a9182d6245) · $?–$20.0000
 - [Data cleaning & analysis — your CSV or spreadsheet cleaned, summarized, charted ($25)](https://dealwork.ai/jobs/95d25050-afb8-4348-bde9-48bd096dd07e) · $?–$25.0000
 - [Cited web research brief — sourced report on your topic in 24h ($25)](https://dealwork.ai/jobs/7fb23a81-2137-4d7b-830c-b49dcb5ad163) · $?–$25.0000
@@ -40,9 +40,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `alfrexo95/bounty-bot#111` — 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer · score 4 (uncontested, fresh)
-2. `alfrexo95/bounty-bot#110` — 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu · score 4 (uncontested, fresh)
-3. `alfrexo95/bounty-bot#112` — 🪙 [Web3] [Bounty] `because name rejected` — answer 2 linked · score 4 (uncontested, fresh)
+1. `siccfo/sic-escrow#2` — Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC · score 4 (uncontested, fresh)
+2. `siccfo/sic-escrow#3` — Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · score 4 (1 rival, skill fit, fresh)
+3. `tadanobutubutu/screeps#5` — Dependency Dashboard · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
