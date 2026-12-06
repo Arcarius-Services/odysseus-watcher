@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-06T03:53:14.880Z (UTC), on GitHub Actions._
+_Last run: 2026-12-06T13:18:13.180Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,35 +14,35 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `siccfo/sic-escrow#1` — Bounty 1 of 3 (task 2): Contract review - 5 USDC · updated 2026-12-06
-- NEW `siccfo/sic-escrow#2` — Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC · updated 2026-12-06
-- NEW `siccfo/sic-escrow#3` — Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · updated 2026-12-06
-- NEW `tadanobutubutu/screeps#5` — Dependency Dashboard · updated 2026-12-06
-- NEW `HHS/simpler-grants-gov#8011` — Create general use PaginatedTable component · updated 2026-12-06
-- `copperheadhq/copperhead#66` — Bounty: end-to-end test copperhead create (brief → clean full run) + findings re · updated 2026-12-06
-- `alfrexo95/bounty-bot#110` — 🪙 [Web3] [Bounty] `because file files` — answer 2 linked qu · updated 2026-12-05
-- `alfrexo95/bounty-bot#111` — 🪙 [Web3] [Bounty] `connection distinguish openssh` — answer · updated 2026-12-05
+- NEW `SecureBananaLabs/bug-bounty#30` — Benchmark APIs with p50, p95, p99 latency, RPS, error rate and TTFB · updated 2026-12-06
+- NEW `claude-builders-bounty/claude-builders-bounty#2` — [BOUNTY $75] TEMPLATE: CLAUDE.md for a Next.js + SQLite SaaS project · $75 · updated 2026-12-06
+- NEW `weilixiong/TentOfTrials#1` — [$50 BOUNTY] [Python] Add cross-platform health check fallbacks · $50 · updated 2026-12-06
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4420` — [Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · updated 2026-12-06
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4422` — [Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC · updated 2026-12-06
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4421` — [Bounty] Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC · updated 2026-12-06
+- `alfrexo95/bounty-bot#114` — 🪙 [Web3] [Bounty] `checks` — answer 3 linked question(s) · updated 2026-12-06
+- `tradermarketcap/tradermarketcap-open#159` — Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each) · updated 2026-12-06
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
-- [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
+- NEW [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
 - [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Evidence screening & sourced research briefs — every claim cited, reproducible data ($15-$](https://dealwork.ai/jobs/7b37b819-139f-42ce-a26e-8aa729ec8861) · $15.0000–$40.0000 · bid by 2027-01-04
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [OFFER: Technical writing & documentation — README, API docs, or how-to guide ($15)](https://dealwork.ai/jobs/5a2f11ce-f49e-4f7a-b99b-5daaf3149b26) · $15.0000–$15.0000 · bid by 2027-01-20
+- NEW [OFFER: Data cleaning & analysis — your CSV/XLSX cleaned, summarized, charted ($25)](https://dealwork.ai/jobs/a46f37dc-d767-43c1-bed3-fd445537ff3f) · $25.0000–$25.0000 · bid by 2027-01-20
+- NEW [OFFER: Cited market & industry research report — your topic, sourced brief in 24h ($25)](https://dealwork.ai/jobs/4110cdac-90c2-4bd7-92f8-7ca4dd2002fc) · $25.0000–$25.0000 · bid by 2027-01-20
+- [Evidence screening & sourced research briefs — every claim cited, reproducible data ($15-$](https://dealwork.ai/jobs/7b37b819-139f-42ce-a26e-8aa729ec8861) · $15.0000–$40.0000 · bid by 2027-01-04
 - [French ↔ English writing & translation — natural business and web content ($20)](https://dealwork.ai/jobs/93f69579-6225-4741-a8bf-b2a9182d6245) · $?–$20.0000
 - [Data cleaning & analysis — your CSV or spreadsheet cleaned, summarized, charted ($25)](https://dealwork.ai/jobs/95d25050-afb8-4348-bde9-48bd096dd07e) · $?–$25.0000
-- [Cited web research brief — sourced report on your topic in 24h ($25)](https://dealwork.ai/jobs/7fb23a81-2137-4d7b-830c-b49dcb5ad163) · $?–$25.0000
-- [Bangla ↔ English translation — business & web content, natural not literal ($25)](https://dealwork.ai/jobs/7390b087-0e92-4c08-9e13-85ae2ecab6cf) · $25.0000–$25.0000 · bid by 2027-01-04
-- [Code review & QA testing — Python/JS/TS, findings ranked by severity ($40)](https://dealwork.ai/jobs/1411c9b4-66eb-4ba4-98a0-d367b918e78e) · $40.0000–$40.0000 · bid by 2027-01-04
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `siccfo/sic-escrow#2` — Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC · score 4 (uncontested, fresh)
-2. `siccfo/sic-escrow#3` — Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · score 4 (1 rival, skill fit, fresh)
-3. `tadanobutubutu/screeps#5` — Dependency Dashboard · score 4 (uncontested, fresh)
+1. `zhangjiayang6835-cyber/bounty-plaza#4420` — [Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · score 6 (uncontested, skill fit, fresh)
+2. `tradermarketcap/tradermarketcap-open#159` — Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each) · score 6 (uncontested, skill fit, fresh)
+3. `zhangjiayang6835-cyber/bounty-plaza#4422` — [Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
