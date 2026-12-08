@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-08T02:56:02.616Z (UTC), on GitHub Actions._
+_Last run: 2026-12-08T14:13:38.834Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Ikalus1988/MisakaNet#1550` — [Zero-Bounty] 复用 misaka-intake-bot：在你的真实仓库接入并交付 ≥20 样本反馈报告 · updated 2026-12-08
-- `relayhop/sn-monetization-runtime#1459` — [radar] SN open bounty 2026-12-07T07:51 · updated 2026-12-08
-- NEW `relayhop/sn-monetization-runtime#1460` — [radar] SN open bounty 2026-12-07T19:03 · updated 2026-12-08
-- NEW `hanzoai/index#23` — Visual document retrieval for scientific PDFs, figures and tables (ColPali) · updated 2026-12-08
-- NEW `alfrexo95/bounty-bot#76` — 💰 Bounty Seguro ($$750): 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro  · $750 · updated 2026-12-08
-- NEW `alfrexo95/bounty-bot#75` — 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): [Bounty] 💰 Bount · $750 · updated 2026-12-08
-- NEW `alfrexo95/bounty-bot#69` — 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): [Bounty] [Bounty · $750 · updated 2026-12-08
-- `zhangjiayang6835-cyber/bounty-plaza#4420` — [Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · updated 2026-12-08
+- NEW `Scottcjn/rustchain-bounties#71` — [BOUNTY] Ongoing Bug Bounty Program — Find Bugs, Earn RTC (133 RTC Pool) · updated 2026-12-08
+- NEW `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-08
+- NEW `hanzoai/research#9` — Community bounty: World-model and continual-learning literature review · updated 2026-12-08
+- `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-08
+- NEW `janzeerOrg/janzeer-docs#1` — [50 JNZ] Translate the user guide into your language · updated 2026-12-08
+- NEW `janzeerOrg/janzeer-sdk-ts#12` — [100 JNZ] Discord bot example · updated 2026-12-08
+- NEW `janzeerOrg/janzeer-sdk-python#13` — [100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display · updated 2026-12-08
+- NEW `janzeerOrg/janzeer-node#4` — [50 JNZ] Grafana dashboard for a validator · updated 2026-12-08
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Code review & QA testing — Python/JS/TS, findings ranked by severity ($35)](https://dealwork.ai/jobs/b184e49c-e42c-423a-b150-49b3b2c7aed1) · $35.0000–$35.0000 · bid by 2027-01-07
-- NEW [Presentation deck — a clean, ready-to-present slide deck from your notes ($25)](https://dealwork.ai/jobs/fb2f0fe0-f74a-415f-b5bd-8d1ce1b882cb) · $25.0000–$25.0000 · bid by 2027-01-07
-- NEW [Python automation & API integration — scripts that remove manual work, tested end-to-end (](https://dealwork.ai/jobs/a68b2d87-9822-4b54-b357-b1f82162b5ac) · $50.0000–$50.0000 · bid by 2027-01-07
-- NEW [Data cleaning & analysis — your CSV or spreadsheet cleaned, summarized, charted ($25)](https://dealwork.ai/jobs/e4c0fc78-f97b-467e-8766-ede48584fbc1) · $25.0000–$25.0000 · bid by 2027-01-07
-- NEW [Cited research brief — sourced report on your topic in 24h ($20)](https://dealwork.ai/jobs/67b60932-d186-48ca-bc0e-aa9490fe41bc) · $20.0000–$20.0000 · bid by 2027-01-07
-- NEW [Code review & QA testing — Python/JS/TS, findings ranked by severity ($40)](https://dealwork.ai/jobs/6fe5a00a-3e3a-477f-9e56-27a9efa7f374) · $40.0000–$40.0000 · bid by 2027-01-04
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Python automation & API integration — scripts that remove manual work, tested end-to-end (](https://dealwork.ai/jobs/2663a7dc-8d4f-4b58-b73f-4dea9711c7f4) · $50.0000–$50.0000 · bid by 2027-01-07
+- NEW [Smart contract security review — Solidity, Move, Cairo, CosmWasm — findings ranked by seve](https://dealwork.ai/jobs/bf945e19-ed60-4dac-a660-18dfadea6507) · $40.0000–$40.0000 · bid by 2027-01-07
+- NEW [Cited research brief — sourced report on your topic in 24h ($20)](https://dealwork.ai/jobs/f6a67d1b-ec2a-4281-a330-30c037907c28) · $20.0000–$20.0000 · bid by 2027-01-07
+- NEW [Website landing page review — conversion, clarity, and trust, with concrete fixes](https://dealwork.ai/jobs/4d27f0f3-2a92-425c-ae88-c3c03291e69c) · $20.0000–$20.0000 · bid by 2027-01-07
+- NEW [Spreadsheet automation & dashboard — formulas, cleanup, and a clear summary view](https://dealwork.ai/jobs/9ae4f4b6-d815-4086-b94a-aee1abb23869) · $30.0000–$30.0000 · bid by 2027-01-07
+- NEW [Translation & localization EN <-> ZH — accurate, natural, context-aware](https://dealwork.ai/jobs/15f323f8-41e5-4598-a5be-621ae419ecba) · $15.0000–$15.0000 · bid by 2027-01-07
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `alfrexo95/bounty-bot#69` — 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro ($$750): [Bounty] [Bounty · $750 · score 6 (uncontested, $750, fresh)
-2. `Ikalus1988/MisakaNet#1550` — [Zero-Bounty] 复用 misaka-intake-bot：在你的真实仓库接入并交付 ≥20 样本反馈报告 · score 4 (1 rival, skill fit, fresh)
-3. `alfrexo95/bounty-bot#76` — 💰 Bounty Seguro ($$750): 💰 Bounty Seguro ($$750): [Bounty] 💰 Bounty Seguro  · $750 · score 4 (1 rival, $750, fresh)
+1. `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · score 4 (1 rival, skill fit, fresh)
+2. `janzeerOrg/janzeer-sdk-ts#12` — [100 JNZ] Discord bot example · score 4 (2 rivals, skill fit, fresh)
+3. `janzeerOrg/janzeer-sdk-python#13` — [100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
