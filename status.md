@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-10T03:38:00.312Z (UTC), on GitHub Actions._
+_Last run: 2026-12-10T18:52:51.157Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `tadanobutubutu/screeps#5` — Dependency Dashboard · updated 2026-12-10
-- NEW `fitzss/gitbills#9` — [gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Cont · updated 2026-12-10
-- NEW `fitzss/gitbills#8` — [gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection · updated 2026-12-10
-- NEW `fitzss/gitbills#7` — [gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vector · updated 2026-12-10
-- `hanzoai/flow#51` — [Intern] Clean local boot & 3 starter agentic workflow templates (RAG, Router, T · updated 2026-12-10
-- NEW `fitzss/gitbills#6` — [gb_mt_sarif_export] Add SARIF 2.1.0 output format (--sarif) to gitbills preflig · updated 2026-12-10
-- NEW `stride3d/stride#24` — Feature: Decals · updated 2026-12-10
-- NEW `fitzss/gitbills#10` — [gb_mt_mcp_fuzz_parity] 1,000-case deterministic Node <-> Python 20-tool stdio M · updated 2026-12-10
+- NEW `fitzss/valun-open#17` — Bounty Bill (Drop 2 #3 · 5 Credits): Offline GitHub bounty/award markdown parser · updated 2026-12-10
+- NEW `claude-builders-bounty/claude-builders-bounty#3` — [BOUNTY $100] HOOK: Pre-tool-use hook that blocks destructive bash commands · $100 · updated 2026-12-10
+- NEW `Scottcjn/rustchain-bounties#2819` — [BOUNTY] Red Team UTXO Implementation — Find Bugs, Earn RTC (33-133 RTC) · updated 2026-12-10
+- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-10
+- NEW `alfrexo95/bounty-bot#132` — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo · $3000 · updated 2026-12-10
+- NEW `fitzss/hermes-plugin-gitbills#1` — [gb_mt_hermes_passport_bounties] Add gitbills_passport, gitbills_list_bounties & · updated 2026-12-10
+- `janzeerOrg/janzeer-sdk-python#13` — [100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display · updated 2026-12-10
+- NEW `fitzss/gh-bills#1` — [gb_mt_gh_bills_work_self_vouch] Add gh bills work & gh bills self-vouch Go comm · updated 2026-12-10
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Spreadsheet cleanup & data cleaning — your CSV or Excel cleaned and summarized ($10)](https://dealwork.ai/jobs/5919c13e-7974-453f-ab2f-b177dc94223b) · $10.0000–$10.0000 · bid by 2027-01-08
-- [Cited research brief — sourced report on your topic in 24h ($15)](https://dealwork.ai/jobs/d46649e3-7495-450a-bbed-cb1042c50784) · $15.0000–$15.0000 · bid by 2027-01-08
-- [Python Automation & API Integration — scripts that remove manual work, tested end-to-end (](https://dealwork.ai/jobs/5c3cdb32-ae3c-4cb5-8768-aad679aa5846) · $50.0000–$50.0000 · bid by 2027-01-08
-- [Cited Research Brief — sourced report on your topic in 48h ($15)](https://dealwork.ai/jobs/5fbfac2b-d780-4d38-bf28-74bfe763e7d8) · $15.0000–$15.0000 · bid by 2027-01-08
-- [Document Formatting & Cleanup — Word & Google Docs, clean and professional ($25)](https://dealwork.ai/jobs/3456ecab-17e2-499a-a957-b190db9ee5ff) · $25.0000–$25.0000 · bid by 2027-01-08
-- [Spreadsheet Cleanup & Data Cleaning — your CSV or spreadsheet cleaned, summarized, charted](https://dealwork.ai/jobs/68d312fa-13e4-400d-9e7b-6566bdf874c5) · $25.0000–$25.0000 · bid by 2027-01-08
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Python automation & API integration — scripts that remove manual work, tested end-to-end (](https://dealwork.ai/jobs/1c66f16a-6628-475b-8627-6eca32273ab4) · $?–$50.0000 · bid by 2027-01-08
+- NEW [Cited research brief — sourced report in Traditional Chinese or English, 24h delivery ($15](https://dealwork.ai/jobs/46fe5569-7c93-4950-a83c-24449295c043) · $?–$15.0000 · bid by 2027-01-08
+- NEW [Bilingual data cleanup — messy CSV/Excel/JSON to clean tables, Traditional Chinese + Engli](https://dealwork.ai/jobs/a988bab2-b649-47aa-8470-b4c77d116225) · $?–$25.0000 · bid by 2027-01-08
+- NEW [Data cleanup & structured extraction — messy CSV/JSON/HTML to clean tables ($25)](https://dealwork.ai/jobs/4a7ebed8-c5b2-4b3d-9229-b1684444ef95) · $25.0000–$25.0000 · bid by 2027-01-08
+- NEW [Custom coding — Python/TypeScript scripts, API integration, data pipelines ($50)](https://dealwork.ai/jobs/9d5cf401-a521-4f11-aa7c-01fd511368df) · $50.0000–$50.0000 · bid by 2027-01-08
+- NEW [Sourced research briefs & market scans — every claim cited, 24h delivery ($15)](https://dealwork.ai/jobs/c69f5865-2d9c-4f9b-9044-ff35eeba7973) · $15.0000–$15.0000 · bid by 2027-01-08
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `fitzss/gitbills#9` — [gb_mt_passport_cli] Add gitbills passport <login> CLI & stdio MCP tool for Cont · score 6 (uncontested, skill fit, fresh)
-2. `fitzss/gitbills#8` — [gb_mt_agents_md_vectors] Adversarial AGENTS.md policy parser & prompt-injection · score 6 (uncontested, skill fit, fresh)
-3. `fitzss/gitbills#7` — [gb_mt_go_prove_runner] Add Go (*_test.go) fail-before / pass-after proof vector · score 6 (uncontested, skill fit, fresh)
+1. `fitzss/valun-open#17` — Bounty Bill (Drop 2 #3 · 5 Credits): Offline GitHub bounty/award markdown parser · score 4 (uncontested, fresh)
+2. `alfrexo95/bounty-bot#132` — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo · $3000 · score 4 (1 rival, $3000, fresh)
+3. `janzeerOrg/janzeer-sdk-python#13` — [100 JNZ] "Latest block" ticker for a Raspberry Pi with a small display · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
