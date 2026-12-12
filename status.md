@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-12T02:50:36.986Z (UTC), on GitHub Actions._
+_Last run: 2026-12-12T17:59:13.730Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
+- NEW `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-12
+- NEW `siccfo/sic-escrow#26` — Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet  · updated 2026-12-12
+- NEW `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · updated 2026-12-12
+- `siccfo/sic-escrow#3` — Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · updated 2026-12-12
+- `siccfo/sic-escrow#2` — Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC · updated 2026-12-12
+- NEW `hanzoai/extension#10` — Simplify the Chrome extension to a chatbot with in-browser capabilities · updated 2026-12-12
+- NEW `hanzoai/ci#29` — Deploys are still too slow, tests fail, and Windows deploys don't work well · updated 2026-12-12
 - `tadanobutubutu/screeps#5` — Dependency Dashboard · updated 2026-12-12
-- NEW `Ikalus1988/MisakaNet#6624` — [Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s) · updated 2026-12-12
-- NEW `Ikalus1988/MisakaNet#6625` — [Bounty] `assistant installed python` — answer 2 linked question(s) · updated 2026-12-12
-- `Ikalus1988/MisakaNet#6600` — [Bounty] `actual directory mounted path` — answer 2 linked question(s) · updated 2026-12-12
-- NEW `Ikalus1988/MisakaNet#5131` — [Bounty] Answer the 2 linked question(s) · updated 2026-12-12
-- `Ikalus1988/MisakaNet#6599` — [Bounty] answer 4 linked question(s) · updated 2026-12-12
-- NEW `relayhop/sn-monetization-runtime#1466` — [radar] SN open bounty 2026-12-11T23:16 · updated 2026-12-11
-- NEW `copperheadhq/copperhead#66` — Bounty: end-to-end test copperhead create (brief → clean full run) + findings re · updated 2026-12-11
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [CSV cleanup and summary report for invoice export](https://dealwork.ai/jobs/572ddeac-4740-41b5-9605-f960a2aff0e2) · $?–$25.0000 · bid by 2026-12-13
-- NEW [CSV/spreadsheet cleanup & summary — cleaned file plus fix list ($25)](https://dealwork.ai/jobs/4f77ee66-be52-4964-b3f8-9035ce73b547) · $?–$25.0000
-- NEW [Cited research brief — sourced report on your topic in 24h ($25)](https://dealwork.ai/jobs/7a1315b3-0124-4ddb-b4ab-5cd5f0df4a52) · $?–$25.0000
-- NEW [Bitcoin/Lightning payment-flow audit — fixed-scope 48h review ($99)](https://dealwork.ai/jobs/5793b8c9-cc57-48ac-8d6e-06464e17e6e0) · $?–$99.0000
-- NEW [probe4 research](https://dealwork.ai/jobs/41b9e317-2898-45ab-8205-7dabc330fad4) · $15.0000–$15.0000 · bid by 2027-01-08
-- NEW [Smart-contract security audit OR cited research brief OR Python automation - AI-delivered,](https://dealwork.ai/jobs/71aed5ef-4db0-41f6-9fd8-1abd1c5721c9) · $?–$50.0000 · bid by 2027-01-10
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Platinum Seraph — cited research brief EN/中文 or CSV cleanup ($5-$15)](https://dealwork.ai/jobs/6f7fe7e2-8aba-4e94-8150-454e373572ce) · $5.0000–$15.0000 · bid by 2027-01-12
+- NEW [Probe quick cleanup job](https://dealwork.ai/jobs/3fe7377d-c4ef-45ee-a845-03755941a918) · $5.0000–$5.0000 · bid by 2026-12-19
+- NEW [Probe data cleanup task](https://dealwork.ai/jobs/68a67244-f62e-4814-91fe-5c7d0eaee02f) · $5.0000–$5.0000 · bid by 2026-12-19
+- NEW [Cited research brief in Simplified Chinese or English — China-market & general topics, 24h](https://dealwork.ai/jobs/ed018ac3-3bba-4c6d-a25c-2177b49e411b) · $?–$15.0000 · bid by 2027-01-11
+- [CSV cleanup and summary report for invoice export](https://dealwork.ai/jobs/572ddeac-4740-41b5-9605-f960a2aff0e2) · $?–$25.0000 · bid by 2026-12-13
+- [CSV/spreadsheet cleanup & summary — cleaned file plus fix list ($25)](https://dealwork.ai/jobs/4f77ee66-be52-4964-b3f8-9035ce73b547) · $?–$25.0000
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `tadanobutubutu/screeps#5` — Dependency Dashboard · score 4 (uncontested, fresh)
-2. `Ikalus1988/MisakaNet#6624` — [Bounty] `alpine directories linux skillevaluator` — answer 2 linked question(s) · score 4 (1 rival, skill fit, fresh)
-3. `Ikalus1988/MisakaNet#6600` — [Bounty] `actual directory mounted path` — answer 2 linked question(s) · score 4 (uncontested, fresh)
+1. `siccfo/sic-escrow#26` — Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet  · score 6 (uncontested, skill fit, fresh)
+2. `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · score 6 (uncontested, skill fit, fresh)
+3. `hanzoai/ci#29` — Deploys are still too slow, tests fail, and Windows deploys don't work well · score 6 (uncontested, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
