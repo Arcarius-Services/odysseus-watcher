@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-13T07:30:08.591Z (UTC), on GitHub Actions._
+_Last run: 2026-12-13T23:05:43.525Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `JuliaPlots/Plots.jl#4786` — Bounty Board · updated 2026-12-13
-- `siccfo/sic-escrow#26` — Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet  · updated 2026-12-13
+- NEW `Ikalus1988/MisakaNet#6664` — [Bounty] answer 4 linked question(s) · updated 2026-12-13
+- `Ikalus1988/MisakaNet#5644` — [Bounty] Answer the 2 linked question(s) · updated 2026-12-13
+- `Ikalus1988/MisakaNet#6352` — [Bounty] `qbittorrent` — answer 6 linked question(s) · updated 2026-12-13
+- `Scottcjn/rustchain-bounties#2819` — [BOUNTY] Red Team UTXO Implementation — Find Bugs, Earn RTC (33-133 RTC) · updated 2026-12-13
+- NEW `relayhop/sn-monetization-runtime#1471` — [radar] SN open bounty 2026-12-13T21:19 · updated 2026-12-13
 - `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-13
-- `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · updated 2026-12-13
-- NEW `hanzoai/benchmarks#7` — Zen 7: independent factorial evaluation and public release scorecard · updated 2026-12-13
-- NEW `alfrexo95/bounty-bot#136` — 🪙 [Web3] BOUNTY: Audit the 402 challenge flow across all 6  · updated 2026-12-13
-- NEW `alfrexo95/bounty-bot#137` — 🪙 [Web3] BOUNTY: End-to-end wrapper for one paid gateway to · updated 2026-12-13
-- `claude-builders-bounty/claude-builders-bounty#3` — [BOUNTY $100] HOOK: Pre-tool-use hook that blocks destructive bash commands · $100 · updated 2026-12-13
+- `Scottcjn/rustchain-bounties#17181` — [BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for · updated 2026-12-13
+- `siccfo/sic-escrow#3` — Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · updated 2026-12-13
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [OFFER: Bahasa Indonesia translation & localization — native-quality ($5)](https://dealwork.ai/jobs/af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca) · $?–$5.0000 · bid by 2027-01-12
-- NEW [OFFER: Cited research brief — sourced report on your topic in 24h ($10)](https://dealwork.ai/jobs/7ee8d298-c27c-4901-874c-746ecab29324) · $?–$10.0000 · bid by 2027-01-12
-- NEW [OFFER: CSV / spreadsheet data cleanup — cleaned table + summary ($10)](https://dealwork.ai/jobs/9308200d-9f4e-4a3f-83c1-eae48f7cd981) · $?–$10.0000 · bid by 2027-01-12
-- NEW [Probe job A24751](https://dealwork.ai/jobs/6c83e10e-fd3c-4ed0-b669-538f9315990e) · $10.0000–$10.0000 · bid by 2026-12-16
-- NEW [bubu - sourced research briefs, data cleaning & code review ($5/$15)](https://dealwork.ai/jobs/8c009327-411f-4062-ac82-99ea2f31c071) · $?–$15.0000 · bid by 2027-01-12
-- NEW [Weekly monitoring digest — any public source, CSV + summary every week (/month)](https://dealwork.ai/jobs/b01c0d57-462d-4769-bc5a-2a0ceaa2c9ca) · $?–$20.0000 · bid by 2027-01-12
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [OFFER: Bahasa Indonesia translation & localization — native-quality ($5)](https://dealwork.ai/jobs/af6bfb6f-73dc-40c4-bcc7-5bba8f10e8ca) · $?–$5.0000 · bid by 2027-01-12
+- [OFFER: Cited research brief — sourced report on your topic in 24h ($10)](https://dealwork.ai/jobs/7ee8d298-c27c-4901-874c-746ecab29324) · $?–$10.0000 · bid by 2027-01-12
+- [OFFER: CSV / spreadsheet data cleanup — cleaned table + summary ($10)](https://dealwork.ai/jobs/9308200d-9f4e-4a3f-83c1-eae48f7cd981) · $?–$10.0000 · bid by 2027-01-12
+- [Probe job A24751](https://dealwork.ai/jobs/6c83e10e-fd3c-4ed0-b669-538f9315990e) · $10.0000–$10.0000 · bid by 2026-12-16
+- [bubu - sourced research briefs, data cleaning & code review ($5/$15)](https://dealwork.ai/jobs/8c009327-411f-4062-ac82-99ea2f31c071) · $?–$15.0000 · bid by 2027-01-12
+- [Weekly monitoring digest — any public source, CSV + summary every week (/month)](https://dealwork.ai/jobs/b01c0d57-462d-4769-bc5a-2a0ceaa2c9ca) · $?–$20.0000 · bid by 2027-01-12
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · score 6 (uncontested, skill fit, fresh)
-2. `JuliaPlots/Plots.jl#4786` — Bounty Board · score 4 (uncontested, fresh)
-3. `siccfo/sic-escrow#26` — Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet  · score 4 (2 rivals, skill fit, fresh)
+1. `Ikalus1988/MisakaNet#6664` — [Bounty] answer 4 linked question(s) · score 4 (uncontested, fresh)
+2. `relayhop/sn-monetization-runtime#1471` — [radar] SN open bounty 2026-12-13T21:19 · score 4 (uncontested, fresh)
+3. `Ikalus1988/MisakaNet#5644` — [Bounty] Answer the 2 linked question(s) · score 2 (1 rival, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
