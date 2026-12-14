@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-13T23:05:43.525Z (UTC), on GitHub Actions._
+_Last run: 2026-12-14T10:39:32.797Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,19 +14,19 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Ikalus1988/MisakaNet#6664` — [Bounty] answer 4 linked question(s) · updated 2026-12-13
-- `Ikalus1988/MisakaNet#5644` — [Bounty] Answer the 2 linked question(s) · updated 2026-12-13
-- `Ikalus1988/MisakaNet#6352` — [Bounty] `qbittorrent` — answer 6 linked question(s) · updated 2026-12-13
-- `Scottcjn/rustchain-bounties#2819` — [BOUNTY] Red Team UTXO Implementation — Find Bugs, Earn RTC (33-133 RTC) · updated 2026-12-13
-- NEW `relayhop/sn-monetization-runtime#1471` — [radar] SN open bounty 2026-12-13T21:19 · updated 2026-12-13
-- `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-13
-- `Scottcjn/rustchain-bounties#17181` — [BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for · updated 2026-12-13
-- `siccfo/sic-escrow#3` — Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC · updated 2026-12-13
+- `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · updated 2026-12-14
+- NEW `HHS/simpler-grants-gov#8011` — Create general use PaginatedTable component · updated 2026-12-14
+- NEW `lizTheDeveloper/privacy-the-game#416` — [opt-out check] FastPeopleSearch: test the removal flow end to end · updated 2026-12-14
+- `bshelby88/raen-bounties#39` — BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or documen · updated 2026-12-14
+- `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-14
+- `tradermarketcap/tradermarketcap-open#159` — Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each) · updated 2026-12-14
+- `Mantitup-Org/vista#62` — Bug: vista deploy still breaks static hosts and platform adapters · updated 2026-12-14
+- NEW `relayhop/sn-monetization-runtime#1473` — [radar] SN open bounty 2026-12-14T07:41 · updated 2026-12-14
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
-- [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
+- NEW [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
 - [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
@@ -40,9 +40,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `Ikalus1988/MisakaNet#6664` — [Bounty] answer 4 linked question(s) · score 4 (uncontested, fresh)
-2. `relayhop/sn-monetization-runtime#1471` — [radar] SN open bounty 2026-12-13T21:19 · score 4 (uncontested, fresh)
-3. `Ikalus1988/MisakaNet#5644` — [Bounty] Answer the 2 linked question(s) · score 2 (1 rival, fresh)
+1. `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · score 6 (uncontested, skill fit, fresh)
+2. `tradermarketcap/tradermarketcap-open#159` — Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each) · score 6 (uncontested, skill fit, fresh)
+3. `lizTheDeveloper/privacy-the-game#416` — [opt-out check] FastPeopleSearch: test the removal flow end to end · score 4 (1 rival, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
