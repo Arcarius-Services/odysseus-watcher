@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-15T07:56:15.047Z (UTC), on GitHub Actions._
+_Last run: 2026-12-16T03:40:59.157Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-15
-- NEW `claude-builders-bounty/claude-builders-bounty#5` — [BOUNTY $200] WORKFLOW: n8n + Claude Code — automated weekly dev summary · $200 · updated 2026-12-15
-- `claude-builders-bounty/claude-builders-bounty#2` — [BOUNTY $75] TEMPLATE: CLAUDE.md for a Next.js + SQLite SaaS project · $75 · updated 2026-12-15
-- `bshelby88/raen-bounties#39` — BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or documen · updated 2026-12-15
-- `hanzoai/research#6` — Community bounty: Persistent local belief graphs and multimodal event evaluation · updated 2026-12-15
-- NEW `INDIGOAZUL/la-tanda-web#89` — 🔭 Chain Explorer Enhancements — 200 LTD Bounty · updated 2026-12-15
-- `Ikalus1988/MisakaNet#6664` — [Bounty] answer 4 linked question(s) · updated 2026-12-15
-- NEW `Ikalus1988/MisakaNet#6714` — [Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s) · updated 2026-12-15
+- `siccfo/sic-escrow#26` — Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet  · updated 2026-12-16
+- `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-16
+- NEW `BrianSeong99/journeyman#87` — Add a Python version of the Fibonacci demo · updated 2026-12-16
+- `Ikalus1988/MisakaNet#6716` — [Bounty] `relevant returned search` — answer 2 linked question(s) · updated 2026-12-16
+- `Ikalus1988/MisakaNet#6715` — [Bounty] `appropriate shell way` — answer 2 linked question(s) · updated 2026-12-16
+- `Ikalus1988/MisakaNet#6714` — [Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s) · updated 2026-12-16
+- `Ikalus1988/MisakaNet#6713` — [Bounty] `pattern powershell` — answer 3 linked question(s) · updated 2026-12-16
+- NEW `digitopia376-sketch/bounty-board#6` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000 · $3000 · updated 2026-12-16
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Quadrilingual cited research brief — Chinese / English / Spanish / Portuguese, 24h ($20)](https://dealwork.ai/jobs/51b7c2ed-c434-4862-9f27-00018ffd3404)
-- NEW [Web app or browser game — built, tested, delivered ($39)](https://dealwork.ai/jobs/9ac07258-10c0-40a1-a8c3-c119228a2a61)
-- NEW [Technical writing & documentation — README, API docs, guides ($12)](https://dealwork.ai/jobs/fda1316e-de65-4574-8542-5734b25505ed)
-- NEW [Python automation & API integration — tested end-to-end ($40)](https://dealwork.ai/jobs/5a3a01b2-ef22-47dd-855a-64f1264400c0)
-- NEW [Cited research brief — sourced report in Chinese or English, 24h ($16)](https://dealwork.ai/jobs/549f72b4-4003-4302-9cff-774771643341)
-- NEW [Data cleaning & analysis — CSV/Excel cleaned, summarized, charted ($20)](https://dealwork.ai/jobs/61b4d5f1-df28-4143-b669-89824c2adaa8)
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Data cleaning & analysis — CSV/Excel cleaned, summarized, charted ($8-20)](https://dealwork.ai/jobs/041d5ec1-c6e0-430e-9bc0-998b3385f60e)
+- NEW [Cited research brief — every key claim sourced, 24h delivery ($5-16)](https://dealwork.ai/jobs/716980e5-5725-42ab-9a75-e37bb55398ab)
+- NEW [Probe bid deadline job](https://dealwork.ai/jobs/b0835848-9393-4b85-807b-20e06bb6360e)
+- NEW [Probe bid job chat flow](https://dealwork.ai/jobs/0287aa4a-08b0-4998-bc0d-faa1635e61d7)
+- NEW [Probe open mode funded field](https://dealwork.ai/jobs/1c6e573f-2163-4113-97f8-3867c031005e)
+- NEW [Probe open mode funding test](https://dealwork.ai/jobs/abd88810-4d6c-4f76-83d1-2e81e7851549)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `bshelby88/raen-bounties#39` — BOUNTY: Audit the 402 challenge flow across all 6 gateway tools + fix or documen · score 4 (uncontested, fresh)
-2. `Ikalus1988/MisakaNet#6714` — [Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s) · score 4 (uncontested, fresh)
-3. `Ikalus1988/MisakaNet#6715` — [Bounty] `appropriate shell way` — answer 2 linked question(s) · score 4 (uncontested, fresh)
+1. `digitopia376-sketch/bounty-board#6` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000 · $3000 · score 6 (uncontested, $3000, fresh)
+2. `digitopia376-sketch/bounty-board#4` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bo · $3000 · score 6 (uncontested, $3000, fresh)
+3. `XHToken/Spark-X2.6#39` — HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛 · score 6 (uncontested, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
