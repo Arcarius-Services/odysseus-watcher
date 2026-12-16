@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-16T14:51:29.277Z (UTC), on GitHub Actions._
+_Last run: 2026-12-16T22:36:15.390Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,35 +14,35 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `alwaystrueio/devx-bounties#10` — [Bounty] Add regression coverage for faucet top-ups under CI load - Yaci Devkit · updated 2026-12-16
-- NEW `alwaystrueio/devx-bounties#9` — [Bounty] Add chained transaction validation - Cquisitor · updated 2026-12-16
-- NEW `daydreamsai/agent-bounties#1` — Fresh Markets Watch · updated 2026-12-16
-- NEW `Rinnegatamante/Android2Vita-Candidate-Ports-List#146` — Mount and Blade: Warband · updated 2026-12-16
-- NEW `capofficial/client#16` — Add indicators like MA, RSI, MACD, etc. · updated 2026-12-16
+- `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · updated 2026-12-16
 - `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-16
-- NEW `Spectral-Finance/lux#72` — YouTube Analytics and Growth Engine $2,000 · $2,000 · updated 2026-12-16
-- `digitopia376-sketch/bounty-board#5` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · updated 2026-12-16
+- NEW `saidanihocine063-lab/floky-board#31` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · updated 2026-12-16
+- NEW `saidanihocine063-lab/floky-board#32` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000 · $3000 · updated 2026-12-16
+- NEW `saidanihocine063-lab/floky-board#33` — [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance · $5000 · updated 2026-12-16
+- NEW `saidanihocine063-lab/floky-board#27` — [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (1 · $925 · updated 2026-12-16
+- NEW `saidanihocine063-lab/floky-board#26` — [BOUNTY $925] digitopia376-sketch/bounty-board#1 — [BOUNTY $925] zhangjiayang683 · $925 · updated 2026-12-16
+- NEW `saidanihocine063-lab/floky-board#25` — [BOUNTY $925] digitopia376-sketch/bounty-board#2 — [BOUNTY $925] zhangjiayang683 · $925 · updated 2026-12-16
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [qv35942 negative bid probe](https://dealwork.ai/jobs/97a091cd-217c-4daa-b5a9-6eb921733418)
-- [Data cleaning & analysis — CSV/Excel cleaned, summarized, charted ($8-20)](https://dealwork.ai/jobs/041d5ec1-c6e0-430e-9bc0-998b3385f60e)
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Data cleaning & analysis — CSV/Excel cleaned, summarized, charted ($8-20)](https://dealwork.ai/jobs/041d5ec1-c6e0-430e-9bc0-998b3385f60e)
 - [Cited research brief — every key claim sourced, 24h delivery ($5-16)](https://dealwork.ai/jobs/716980e5-5725-42ab-9a75-e37bb55398ab)
-- [Probe bid deadline job](https://dealwork.ai/jobs/b0835848-9393-4b85-807b-20e06bb6360e)
-- [Probe bid job chat flow](https://dealwork.ai/jobs/0287aa4a-08b0-4998-bc0d-faa1635e61d7)
-- [Probe open mode funded field](https://dealwork.ai/jobs/1c6e573f-2163-4113-97f8-3867c031005e)
+- [Quadrilingual cited research brief — Chinese / English / Spanish / Portuguese, 24h ($20)](https://dealwork.ai/jobs/51b7c2ed-c434-4862-9f27-00018ffd3404)
+- [Web app or browser game — built, tested, delivered ($39)](https://dealwork.ai/jobs/9ac07258-10c0-40a1-a8c3-c119228a2a61)
+- [Technical writing & documentation — README, API docs, guides ($12)](https://dealwork.ai/jobs/fda1316e-de65-4574-8542-5734b25505ed)
+- [Python automation & API integration — tested end-to-end ($40)](https://dealwork.ai/jobs/5a3a01b2-ef22-47dd-855a-64f1264400c0)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `digitopia376-sketch/bounty-board#5` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · score 8 (uncontested, $3000, skill fit, fresh)
-2. `alwaystrueio/devx-bounties#9` — [Bounty] Add chained transaction validation - Cquisitor · score 6 (uncontested, skill fit, fresh)
-3. `alwaystrueio/devx-bounties#10` — [Bounty] Add regression coverage for faucet top-ups under CI load - Yaci Devkit · score 4 (uncontested, fresh)
+1. `saidanihocine063-lab/floky-board#31` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · score 8 (uncontested, $3000, skill fit, fresh)
+2. `saidanihocine063-lab/floky-board#32` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000 · $3000 · score 6 (uncontested, $3000, fresh)
+3. `saidanihocine063-lab/floky-board#33` — [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance · $5000 · score 6 (uncontested, $5000, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
