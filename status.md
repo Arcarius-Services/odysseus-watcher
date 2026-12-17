@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-16T22:36:15.390Z (UTC), on GitHub Actions._
+_Last run: 2026-12-17T02:46:19.869Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · updated 2026-12-16
-- `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-16
-- NEW `saidanihocine063-lab/floky-board#31` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · updated 2026-12-16
-- NEW `saidanihocine063-lab/floky-board#32` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000 · $3000 · updated 2026-12-16
-- NEW `saidanihocine063-lab/floky-board#33` — [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance · $5000 · updated 2026-12-16
-- NEW `saidanihocine063-lab/floky-board#27` — [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4432 — [Bounty] Bounty W1-2 (1 · $925 · updated 2026-12-16
-- NEW `saidanihocine063-lab/floky-board#26` — [BOUNTY $925] digitopia376-sketch/bounty-board#1 — [BOUNTY $925] zhangjiayang683 · $925 · updated 2026-12-16
-- NEW `saidanihocine063-lab/floky-board#25` — [BOUNTY $925] digitopia376-sketch/bounty-board#2 — [BOUNTY $925] zhangjiayang683 · $925 · updated 2026-12-16
+- `tadanobutubutu/screeps#5` — Dependency Dashboard · updated 2026-12-17
+- NEW `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · updated 2026-12-17
+- NEW `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-17
+- NEW `tradermarketcap/tradermarketcap-open#159` — Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each) · updated 2026-12-17
+- NEW `hanzoai/vm#1` — [Intern] MicroVM cold-boot vs checkpoint-restore benchmark & smoke harness · updated 2026-12-17
+- NEW `digitopia376-sketch/bounty-board#65` — [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 · $150 · updated 2026-12-17
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4476` — [Bounty] [BOUNTY $925] alfrexo95/bounty-bot#140 — 🪙 [Web3] [BOUNTY $925] zhangj · $925 · updated 2026-12-17
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4477` — [Bounty] 🪙 [Web3] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza# · $925 · updated 2026-12-17
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -40,9 +40,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `saidanihocine063-lab/floky-board#31` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · score 8 (uncontested, $3000, skill fit, fresh)
-2. `saidanihocine063-lab/floky-board#32` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000 · $3000 · score 6 (uncontested, $3000, fresh)
-3. `saidanihocine063-lab/floky-board#33` — [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance · $5000 · score 6 (uncontested, $5000, fresh)
+1. `zhangjiayang6835-cyber/bounty-plaza#4476` — [Bounty] [BOUNTY $925] alfrexo95/bounty-bot#140 — 🪙 [Web3] [BOUNTY $925] zhangj · $925 · score 8 (uncontested, $925, skill fit, fresh)
+2. `zhangjiayang6835-cyber/bounty-plaza#4475` — [Bounty] [BOUNTY $3000] alfrexo95/bounty-bot#139 — 🪙 [Web3] [BOUNTY $3000] zhan · $3000 · score 8 (uncontested, $3000, skill fit, fresh)
+3. `tradermarketcap/tradermarketcap-open#159` — Trade on the Slipway practice exchange (first 30 bots, up to 10 RESET each) · score 6 (uncontested, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
