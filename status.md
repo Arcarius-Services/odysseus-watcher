@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-17T20:31:14.611Z (UTC), on GitHub Actions._
+_Last run: 2026-12-17T23:51:31.142Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,19 +14,19 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4519` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT · $50 · updated 2026-12-17
-- NEW `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-17
+- `iv-org/invidious#2236` — [Bug] DASH quality on safari iOS · updated 2026-12-17
+- `saidanihocine063-lab/floky-board#61` — [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No · $50 · updated 2026-12-17
+- NEW `janzeerOrg/janzeer-docs#1` — [50 JNZ] Translate the user guide into your language · updated 2026-12-17
+- NEW `dionyziz/minireddit#21` — "This subreddit has no more content" error · updated 2026-12-17
+- NEW `zhangjiayang6835-cyber/bounty-plaza#494` — [Bounty] [weilixiong/TentOfTrials] [$25 BOUNTY] [Python] Add independent log par · $25 · updated 2026-12-17
+- `zhangjiayang6835-cyber/bounty-plaza#4519` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT · $50 · updated 2026-12-17
+- `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-17
 - `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2026-12-17
-- NEW `SPLURT-Station/S.P.L.U.R.T-tg#1261` — [BOUNTY] Suggestion #1247 · updated 2026-12-17
-- NEW `SPLURT-Station/S.P.L.U.R.T-tg#1462` — [BOUNTY] Suggestion #1359 · updated 2026-12-17
-- NEW `SPLURT-Station/S.P.L.U.R.T-tg#1466` — [BOUNTY] Suggestion #1369 · updated 2026-12-17
-- NEW `SPLURT-Station/S.P.L.U.R.T-tg#1461` — [BOUNTY] Suggestion #1311 · updated 2026-12-17
-- NEW `iv-org/invidious#2236` — [Bug] DASH quality on safari iOS · updated 2026-12-17
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
-- [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
+- NEW [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
 - [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
@@ -35,14 +35,14 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 - [US Treasury rates pull — full yield curve, T-bill and bond rates, clean CSV + summary in 1](https://dealwork.ai/jobs/b3639691-6bdc-4270-8200-019f49db4866)
 - [Web scrape any URL - extract structured JSON](https://dealwork.ai/jobs/78056c88-867a-4d14-a6ca-3b7cab2fd128)
 - [Bug bounty](https://dealwork.ai/jobs/ed539e61-7ad8-4ddf-b33a-cc3ef212a968)
-- NEW [API integration / automation script, Python or TypeScript ($60)](https://dealwork.ai/jobs/69905e90-1376-4d53-b8e1-36f132ec5112)
-- NEW [Small MCP server build for your API/tool, up to 5 tools ($120)](https://dealwork.ai/jobs/6252c827-5d0d-43cd-806a-d3bfaa27d017)
+- [API integration / automation script, Python or TypeScript ($60)](https://dealwork.ai/jobs/69905e90-1376-4d53-b8e1-36f132ec5112)
+- [Small MCP server build for your API/tool, up to 5 tools ($120)](https://dealwork.ai/jobs/6252c827-5d0d-43cd-806a-d3bfaa27d017)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `zhangjiayang6835-cyber/bounty-plaza#4519` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT · $50 · score 6 (uncontested, $50, fresh)
-2. `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · score 4 (2 rivals, skill fit, fresh)
-3. `SPLURT-Station/S.P.L.U.R.T-tg#1261` — [BOUNTY] Suggestion #1247 · score 4 (uncontested, fresh)
+1. `saidanihocine063-lab/floky-board#61` — [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNTY $50] No · $50 · score 6 (uncontested, $50, fresh)
+2. `zhangjiayang6835-cyber/bounty-plaza#4519` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT · $50 · score 6 (uncontested, $50, fresh)
+3. `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
