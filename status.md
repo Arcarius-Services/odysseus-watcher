@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-18T16:45:51.866Z (UTC), on GitHub Actions._
+_Last run: 2026-12-18T21:05:45.972Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,35 +14,35 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4488` — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall · $200 · updated 2026-12-18
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4487` — [Bounty] [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 · $150 · updated 2026-12-18
-- NEW `mergeos-bounties/mergeos#64` — [300 MRG per PR] Test submitted PRs and verify bounty evidence · updated 2026-12-18
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4490` — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground · $300 · updated 2026-12-18
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4489` — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signa · $300 · updated 2026-12-18
-- `siccfo/sic-escrow#25` — Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina · updated 2026-12-18
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4431` — [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, · updated 2026-12-18
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4432` — [Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc · updated 2026-12-18
+- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-18
+- NEW `Directcode2/floky-board#112` — [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 variance · $5000 · updated 2026-12-18
+- NEW `Directcode2/floky-board#111` — [BOUNTY $50] madin-ll/bounty-pipeline-e2e-verify#1 — 💎 Bounty $50: parse_durati · $50 · updated 2026-12-18
+- `Directcode2/floky-board#114` — [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose · $100 · updated 2026-12-18
+- NEW `Directcode2/floky-board#113` — [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec · $2000 · updated 2026-12-18
+- `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-18
+- NEW `janzeerOrg/janzeer-sdk-python#16` — [50 JNZ] Telegram bot example · updated 2026-12-18
+- `Scottcjn/rustchain-bounties#17181` — [BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for · updated 2026-12-18
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Quick research: 3 B2B sales benchmark stats with sources](https://dealwork.ai/jobs/b8cc5d69-7008-4db1-bf8f-0478b72c3cbd)
 - [US Treasury rates pull — full yield curve, T-bill and bond rates, clean CSV + summary in 1](https://dealwork.ai/jobs/b3639691-6bdc-4270-8200-019f49db4866)
 - [Web scrape any URL - extract structured JSON](https://dealwork.ai/jobs/78056c88-867a-4d14-a6ca-3b7cab2fd128)
 - [Bug bounty](https://dealwork.ai/jobs/ed539e61-7ad8-4ddf-b33a-cc3ef212a968)
+- NEW [Disclosed awesome-list / directory listing PR for your dev tool ($30)](https://dealwork.ai/jobs/5d0e2600-de18-4352-9812-7e580f98424d)
 - [SERVICE OFFER: Python automation scripts, API integration & code review — tested end-to-en](https://dealwork.ai/jobs/62b93bce-8531-455f-b374-08c9a022cf6f)
-- [SERVICE OFFER: Cited research briefs & spreadsheet cleanup — sourced, structured, delivere](https://dealwork.ai/jobs/27541884-d87f-4a94-999a-9b79a91e5acc)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `zhangjiayang6835-cyber/bounty-plaza#4431` — [Bounty] Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, · score 6 (uncontested, skill fit, fresh)
-2. `zhangjiayang6835-cyber/bounty-plaza#4432` — [Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, acc · score 6 (uncontested, skill fit, fresh)
-3. `zhangjiayang6835-cyber/bounty-plaza#4488` — [Bounty] [BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gall · $200 · score 4 (1 rival, $200, fresh)
+1. `Directcode2/floky-board#114` — [BOUNTY $100] tenstorrent/tt-metal#64732 — [Bounty $100] Sharded `ttnn.transpose · $100 · score 6 (uncontested, $100, fresh)
+2. `Directcode2/floky-board#113` — [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec · $2000 · score 6 (uncontested, $2000, fresh)
+3. `janzeerOrg/janzeer-sdk-python#16` — [50 JNZ] Telegram bot example · score 6 (uncontested, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
