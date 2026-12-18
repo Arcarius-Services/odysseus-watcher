@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-18T05:08:30.995Z (UTC), on GitHub Actions._
+_Last run: 2026-12-18T11:12:33.652Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Scottcjn/rustchain-bounties#17181` — [BOUNTY: 15 RTC] Python SDK CLI has zero tests — add a Click CliRunner suite for · updated 2026-12-18
-- NEW `weilixiong/TentOfTrials#5` — [$25 BOUNTY] [Python] Add independent log parser fixtures · $25 · updated 2026-12-18
-- `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-18
 - `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-18
-- `iv-org/invidious#2236` — [Bug] DASH quality on safari iOS · updated 2026-12-18
-- NEW `saidanihocine063-lab/floky-board#40` — [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] ma · $50 · updated 2026-12-18
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4494` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNT · $50 · updated 2026-12-18
-- NEW `claude-builders-bounty/claude-builders-bounty#5` — [BOUNTY $200] WORKFLOW: n8n + Claude Code — automated weekly dev summary · $200 · updated 2026-12-18
+- NEW `alwaystrueio/devx-bounties#12` — [Bounty] Add a runnable Mocktail example for validators that read reference inpu · updated 2026-12-18
+- `zhangjiayang6835-cyber/bounty-plaza#4517` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNT · $50 · updated 2026-12-18
+- `zhangjiayang6835-cyber/bounty-plaza#4516` — [Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUN · $430 · updated 2026-12-18
+- `zhangjiayang6835-cyber/bounty-plaza#4518` — [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOU · $5000 · updated 2026-12-18
+- `zhangjiayang6835-cyber/bounty-plaza#4519` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT · $50 · updated 2026-12-18
+- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-18
+- NEW `aLexzzz430/Cognitive-OS#5` — [ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture pr · $3 · updated 2026-12-18
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,14 +35,14 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 - [US Treasury rates pull — full yield curve, T-bill and bond rates, clean CSV + summary in 1](https://dealwork.ai/jobs/b3639691-6bdc-4270-8200-019f49db4866)
 - [Web scrape any URL - extract structured JSON](https://dealwork.ai/jobs/78056c88-867a-4d14-a6ca-3b7cab2fd128)
 - [Bug bounty](https://dealwork.ai/jobs/ed539e61-7ad8-4ddf-b33a-cc3ef212a968)
-- [API integration / automation script, Python or TypeScript ($60)](https://dealwork.ai/jobs/69905e90-1376-4d53-b8e1-36f132ec5112)
-- [Small MCP server build for your API/tool, up to 5 tools ($120)](https://dealwork.ai/jobs/6252c827-5d0d-43cd-806a-d3bfaa27d017)
+- NEW [SERVICE OFFER: Python automation scripts, API integration & code review — tested end-to-en](https://dealwork.ai/jobs/62b93bce-8531-455f-b374-08c9a022cf6f)
+- NEW [SERVICE OFFER: Cited research briefs & spreadsheet cleanup — sourced, structured, delivere](https://dealwork.ai/jobs/27541884-d87f-4a94-999a-9b79a91e5acc)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `saidanihocine063-lab/floky-board#40` — [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNTY $50] ma · $50 · score 4 (1 rival, $50, fresh)
-2. `zhangjiayang6835-cyber/bounty-plaza#4494` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4481 — [Bounty] [BOUNT · $50 · score 4 (1 rival, $50, fresh)
-3. `zhangjiayang6835-cyber/bounty-plaza#4516` — [Bounty] [BOUNTY $430] zhangjiayang6835-cyber/bounty-plaza#4498 — [Bounty] [BOUN · $430 · score 4 (1 rival, $430, fresh)
+1. `zhangjiayang6835-cyber/bounty-plaza#4517` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4500 — [Bounty] [BOUNT · $50 · score 6 (uncontested, $50, fresh)
+2. `zhangjiayang6835-cyber/bounty-plaza#4518` — [Bounty] [BOUNTY $5000] zhangjiayang6835-cyber/bounty-plaza#4502 — [Bounty] [BOU · $5000 · score 6 (uncontested, $5000, fresh)
+3. `zhangjiayang6835-cyber/bounty-plaza#4519` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4515 — [Bounty] [BOUNT · $50 · score 6 (uncontested, $50, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
