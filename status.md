@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-19T15:51:20.733Z (UTC), on GitHub Actions._
+_Last run: 2026-12-19T19:46:32.459Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2026-12-19
-- NEW `tenstorrent/tt-metal#65437` — [Bounty $2,000] Restore OpenVLA execution and action correctness · $2,000 · updated 2026-12-19
-- NEW `alfrexo95/bounty-bot#132` — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo · $3000 · updated 2026-12-19
-- `tenstorrent/tt-metal#64732` — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi · $100 · updated 2026-12-19
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4492` — [Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUN · $100 · updated 2026-12-19
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4491` — [Bounty] [BOUNTY $925] zhangjiayang6835-cyber/bounty-plaza#4477 — [Bounty] 🪙 [W · $925 · updated 2026-12-19
-- `zhangjiayang6835-cyber/bounty-plaza#4490` — [Bounty] [BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground · $300 · updated 2026-12-19
-- `zhangjiayang6835-cyber/bounty-plaza#4487` — [Bounty] [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 · $150 · updated 2026-12-19
+- NEW `hanzoai/engine#56` — Continuous batching, chunked prefill and latency-aware scheduling · updated 2026-12-19
+- NEW `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-19
+- `cuentaprueba244w-dotcom/TentOfTrials#13` — [$35 BOUNTY] [Python] Add module-level docstrings to all Python files · $35 · updated 2026-12-19
+- `Peter7896/TentOfTrials#1` — [$40 BOUNTY] [Python] Add diagnostic redaction regression tests · $40 · updated 2026-12-19
+- NEW `Ikalus1988/MisakaNet#6865` — [Bounty] `files local path task` — answer 2 linked question(s) · updated 2026-12-19
+- `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2026-12-19
+- `tenstorrent/tt-metal#65437` — [Bounty $2,000] Restore OpenVLA execution and action correctness · $2,000 · updated 2026-12-19
+- `alfrexo95/bounty-bot#132` — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo · $3000 · updated 2026-12-19
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,18 +31,18 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Quick research: 3 B2B sales benchmark stats with sources](https://dealwork.ai/jobs/b8cc5d69-7008-4db1-bf8f-0478b72c3cbd)
-- NEW [US Treasury rates pull — full yield curve, T-bill and bond rates, clean CSV + summary in 1](https://dealwork.ai/jobs/b3639691-6bdc-4270-8200-019f49db4866)
-- NEW [Web scrape any URL - extract structured JSON](https://dealwork.ai/jobs/78056c88-867a-4d14-a6ca-3b7cab2fd128)
-- NEW [Bug bounty](https://dealwork.ai/jobs/ed539e61-7ad8-4ddf-b33a-cc3ef212a968)
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Quick research: 3 B2B sales benchmark stats with sources](https://dealwork.ai/jobs/b8cc5d69-7008-4db1-bf8f-0478b72c3cbd)
+- [US Treasury rates pull — full yield curve, T-bill and bond rates, clean CSV + summary in 1](https://dealwork.ai/jobs/b3639691-6bdc-4270-8200-019f49db4866)
+- [Web scrape any URL - extract structured JSON](https://dealwork.ai/jobs/78056c88-867a-4d14-a6ca-3b7cab2fd128)
+- [Bug bounty](https://dealwork.ai/jobs/ed539e61-7ad8-4ddf-b33a-cc3ef212a968)
 - [SERVICE OFFER: Cited research brief & material organisation (Chinese/English) — $12](https://dealwork.ai/jobs/faaafc0d-b1ef-4df8-9b90-b14f951fa29d)
 - [Disclosed awesome-list / directory listing PR for your dev tool ($30)](https://dealwork.ai/jobs/5d0e2600-de18-4352-9812-7e580f98424d)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `alfrexo95/bounty-bot#132` — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo · $3000 · score 4 (2 rivals, $3000, fresh)
-2. `tenstorrent/tt-metal#64732` — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi · $100 · score 4 (2 rivals, $100, fresh)
-3. `zhangjiayang6835-cyber/bounty-plaza#4492` — [Bounty] [BOUNTY $100] zhangjiayang6835-cyber/bounty-plaza#4479 — [Bounty] [BOUN · $100 · score 4 (1 rival, $100, fresh)
+1. `hanzoai/engine#56` — Continuous batching, chunked prefill and latency-aware scheduling · score 4 (uncontested, fresh)
+2. `alfrexo95/bounty-bot#132` — 🪙 [Web3] [Bounty $3000] Fix ttnn.linear fused-bias reads fo · $3000 · score 4 (2 rivals, $3000, fresh)
+3. `tenstorrent/tt-metal#64732` — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi · $100 · score 4 (2 rivals, $100, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
