@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-20T18:47:58.828Z (UTC), on GitHub Actions._
+_Last run: 2026-12-20T22:18:10.040Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,29 +14,29 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-20
-- NEW `relayhop/sn-monetization-runtime#1482` — [radar] SN open bounty 2026-12-20T18:14 · updated 2026-12-20
-- `SPLURT-Station/S.P.L.U.R.T-tg#1480` — [BOUNTY] Suggestion #1390 · updated 2026-12-20
-- NEW `siccfo/sic-escrow#24` — Bounty W1-1 (15 USDC): Read-only SIC task board · updated 2026-12-20
-- NEW `Scottcjn/rustchain-bounties#1102` — [EASY BOUNTY: 2-3 RTC] Find and Report a BoTTube Bug · updated 2026-12-20
-- `hanzoai/research#6` — Community bounty: Persistent local belief graphs and multimodal event evaluation · updated 2026-12-20
-- `hanzoai/research#9` — Community bounty: World-model and continual-learning literature review · updated 2026-12-20
-- NEW `claude-builders-bounty/claude-builders-bounty#5` — [BOUNTY $200] WORKFLOW: n8n + Claude Code — automated weekly dev summary · $200 · updated 2026-12-20
+- NEW `relayhop/sn-monetization-runtime#1483` — [radar] SN open bounty 2026-12-20T22:16 · updated 2026-12-20
+- `LBD-Literature-Based-Discovery/conjecture-lab#7` — [Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRN · updated 2026-12-20
+- NEW `Scottcjn/rustchain-bounties#71` — [BOUNTY] Ongoing Bug Bounty Program — Find Bugs, Earn RTC (133 RTC Pool) · updated 2026-12-20
+- NEW `INDIGOAZUL/la-tanda-web#268` — [BOUNTY] Notification Center improvements: grouping + inline actions + history p · updated 2026-12-20
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-20
+- NEW `stride3d/stride#24` — Feature: Decals · updated 2026-12-20
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4536` — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula · updated 2026-12-20
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4482` — [Bounty] [BOUNTY $5000] tenstorrent/tt-metal#69121 — [Bounty $5k] Multicore FP32 · $5000 · updated 2026-12-20
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)_none open right now_
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `claude-builders-bounty/claude-builders-bounty#4` — [BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structu · $150 · score 6 (2 rivals, $150, skill fit, fresh)
-2. `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · score 4 (2 rivals, skill fit, fresh)
-3. `relayhop/sn-monetization-runtime#1482` — [radar] SN open bounty 2026-12-20T18:14 · score 4 (uncontested, fresh)
+1. `relayhop/sn-monetization-runtime#1483` — [radar] SN open bounty 2026-12-20T22:16 · score 4 (uncontested, fresh)
+2. `LBD-Literature-Based-Discovery/conjecture-lab#7` — [Bounty · 1.0× First Claim] Audit #219: Nitroplast organelle importing algal rRN · score 4 (uncontested, fresh)
+3. `zhangjiayang6835-cyber/bounty-plaza#4536` — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
