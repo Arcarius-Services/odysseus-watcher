@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-21T07:51:13.716Z (UTC), on GitHub Actions._
+_Last run: 2026-12-21T17:51:10.861Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
+- `LBD-Literature-Based-Discovery/conjecture-lab#8` — [Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd  · updated 2026-12-21
 - `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-21
-- `hanzoai/index#23` — Visual document retrieval for scientific PDFs, figures and tables (ColPali) · updated 2026-12-21
-- NEW `digitopia376-sketch/bounty-board#38` — [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec · $2000 · updated 2026-12-21
-- NEW `SecureBananaLabs/bug-bounty#76` — Technical Poem Generation and Content Creation · updated 2026-12-21
-- NEW `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · updated 2026-12-21
-- NEW `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-21
-- NEW `SecureBananaLabs/bug-bounty#80` — Pixel Art Creation with high Creative Thinking · updated 2026-12-21
-- NEW `hanzoai/research#2` — Zen 7: signed permissionless benchmark and experiment registry · updated 2026-12-21
+- NEW `Ikalus1988/MisakaNet#6876` — [Bounty] `actual audit distinguish path` — answer 2 linked question(s) · updated 2026-12-21
+- NEW `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-21
+- `claude-builders-bounty/claude-builders-bounty#3` — [BOUNTY $100] HOOK: Pre-tool-use hook that blocks destructive bash commands · $100 · updated 2026-12-21
+- `Scottcjn/rustchain-bounties#71` — [BOUNTY] Ongoing Bug Bounty Program — Find Bugs, Earn RTC (133 RTC Pool) · updated 2026-12-21
+- `hanzoai/research#6` — Community bounty: Persistent local belief graphs and multimodal event evaluation · updated 2026-12-21
+- NEW `Ikalus1988/MisakaNet#6875` — [Bounty] `checks distinguish` — answer 3 linked question(s) · updated 2026-12-21
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -34,9 +34,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)_none open right now_
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · score 6 (uncontested, skill fit, fresh)
-2. `digitopia376-sketch/bounty-board#38` — [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec · $2000 · score 4 (1 rival, $2000, fresh)
-3. `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · score 4 (2 rivals, skill fit, fresh)
+1. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 6 (uncontested, skill fit, fresh)
+2. `LBD-Literature-Based-Discovery/conjecture-lab#8` — [Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd  · score 4 (uncontested, fresh)
+3. `Ikalus1988/MisakaNet#6875` — [Bounty] `checks distinguish` — answer 3 linked question(s) · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
