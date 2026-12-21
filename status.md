@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-21T01:32:11.200Z (UTC), on GitHub Actions._
+_Last run: 2026-12-21T07:51:13.716Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -15,13 +15,13 @@ _none open right now_
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
 - `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-21
-- `claude-builders-bounty/claude-builders-bounty#4` — [BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structu · $150 · updated 2026-12-21
-- `claude-builders-bounty/claude-builders-bounty#3` — [BOUNTY $100] HOOK: Pre-tool-use hook that blocks destructive bash commands · $100 · updated 2026-12-21
-- `claude-builders-bounty/claude-builders-bounty#2` — [BOUNTY $75] TEMPLATE: CLAUDE.md for a Next.js + SQLite SaaS project · $75 · updated 2026-12-21
-- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-21
-- NEW `asyncapi/conference-website#1134` — feat: extend cypress test · updated 2026-12-21
-- `LBD-Literature-Based-Discovery/conjecture-lab#6` — [Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing · updated 2026-12-21
-- `zhangjiayang6835-cyber/bounty-plaza#4502` — [Bounty] [BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New · $5000 · updated 2026-12-21
+- `hanzoai/index#23` — Visual document retrieval for scientific PDFs, figures and tables (ColPali) · updated 2026-12-21
+- NEW `digitopia376-sketch/bounty-board#38` — [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec · $2000 · updated 2026-12-21
+- NEW `SecureBananaLabs/bug-bounty#76` — Technical Poem Generation and Content Creation · updated 2026-12-21
+- NEW `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · updated 2026-12-21
+- NEW `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-21
+- NEW `SecureBananaLabs/bug-bounty#80` — Pixel Art Creation with high Creative Thinking · updated 2026-12-21
+- NEW `hanzoai/research#2` — Zen 7: signed permissionless benchmark and experiment registry · updated 2026-12-21
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -34,9 +34,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)_none open right now_
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `claude-builders-bounty/claude-builders-bounty#4` — [BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structu · $150 · score 6 (2 rivals, $150, skill fit, fresh)
-2. `asyncapi/conference-website#1134` — feat: extend cypress test · score 6 (uncontested, skill fit, fresh)
-3. `LBD-Literature-Based-Discovery/conjecture-lab#6` — [Bounty · 1.0× First Claim] Audit #252: Pangolins & jerboas independently losing · score 4 (uncontested, fresh)
+1. `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · score 6 (uncontested, skill fit, fresh)
+2. `digitopia376-sketch/bounty-board#38` — [BOUNTY $2000] tenstorrent/tt-metal#65437 — [Bounty $2,000] Restore OpenVLA exec · $2000 · score 4 (1 rival, $2000, fresh)
+3. `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
