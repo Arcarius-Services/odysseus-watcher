@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-22T14:56:25.064Z (UTC), on GitHub Actions._
+_Last run: 2026-12-22T20:48:33.842Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Ikalus1988/MisakaNet#6900` — [Bounty] `pdf powershell project way` — answer 2 linked question(s) · updated 2026-12-22
-- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-22
-- NEW `relayhop/sn-monetization-runtime#1493` — [radar] SN open bounty 2026-12-22T13:51 · updated 2026-12-22
+- `tadanobutubutu/screeps#5` — Dependency Dashboard · updated 2026-12-22
 - `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-22
-- `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · updated 2026-12-22
-- `liquid-labs/policy-vendors-google#2` — Create Google Workspace user management documentation · updated 2026-12-22
-- NEW `hanzoai/engine#65` — Deterministic AI execution profiles · updated 2026-12-22
-- `hanzoai/benchmarks#8` — Research evidence conformance: native SDK capture, reproducible model benchmarks · updated 2026-12-22
+- `tenstorrent/tt-metal#65437` — [Bounty $2,000] Restore OpenVLA execution and action correctness · $2,000 · updated 2026-12-22
+- NEW `tenstorrent/tt-metal#64732` — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi · $100 · updated 2026-12-22
+- `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-22
+- `hanzoai/engine#65` — Deterministic AI execution profiles · updated 2026-12-22
+- NEW `digitopia376-sketch/bounty-board#63` — [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures · $300 · updated 2026-12-22
+- NEW `janzeerOrg/janzeer-node#12` — [20 JNZ] Field report: a watch-only node for 7 days on your hardware · updated 2026-12-22
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · score 6 (uncontested, skill fit, fresh)
-2. `Ikalus1988/MisakaNet#6900` — [Bounty] `pdf powershell project way` — answer 2 linked question(s) · score 4 (uncontested, fresh)
-3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+1. `tadanobutubutu/screeps#5` — Dependency Dashboard · score 4 (uncontested, fresh)
+2. `tenstorrent/tt-metal#64732` — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi · $100 · score 4 (2 rivals, $100, fresh)
+3. `hanzoai/engine#65` — Deterministic AI execution profiles · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
