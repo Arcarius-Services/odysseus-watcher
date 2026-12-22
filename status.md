@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-21T17:51:10.861Z (UTC), on GitHub Actions._
+_Last run: 2026-12-22T00:26:00.399Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `LBD-Literature-Based-Discovery/conjecture-lab#8` — [Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd  · updated 2026-12-21
+- NEW `liquid-labs/policy-vendors-google#2` — Create Google Workspace user management documentation · updated 2026-12-22
+- NEW `Scottcjn/rustchain-bounties#2180` — [BOUNTY: 5 RTC] Create a YouTube or BoTTube video tutorial about any Elyan Labs  · updated 2026-12-22
+- `Scottcjn/rustchain-bounties#1524` — [BOUNTY: 5-50 RTC] Beacon Atlas — Build, Join, and Interact in the 3D Agent Worl · updated 2026-12-21
+- NEW `Scottcjn/rustchain-bounties#1113` — [BOUNTY: 5 RTC] RTC Token Distribution Analysis · updated 2026-12-21
 - `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-21
-- NEW `Ikalus1988/MisakaNet#6876` — [Bounty] `actual audit distinguish path` — answer 2 linked question(s) · updated 2026-12-21
-- NEW `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-21
-- `claude-builders-bounty/claude-builders-bounty#3` — [BOUNTY $100] HOOK: Pre-tool-use hook that blocks destructive bash commands · $100 · updated 2026-12-21
-- `Scottcjn/rustchain-bounties#71` — [BOUNTY] Ongoing Bug Bounty Program — Find Bugs, Earn RTC (133 RTC Pool) · updated 2026-12-21
-- `hanzoai/research#6` — Community bounty: Persistent local belief graphs and multimodal event evaluation · updated 2026-12-21
-- NEW `Ikalus1988/MisakaNet#6875` — [Bounty] `checks distinguish` — answer 3 linked question(s) · updated 2026-12-21
+- NEW `dmarzzz/bounty-flagstem#8` — [options] Suggest the closest option for a mistyped name · updated 2026-12-21
+- NEW `decentralpark1/bounty-argreed#2` — [options] Short options written together ($5 bounty) · $5 · updated 2026-12-21
+- NEW `dmarzzz/bounty-flagstem#5` — [options] Restrict an option to a set of choices ($5 bounty) · $5 · updated 2026-12-21
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,12 +31,13 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)_none open right now_
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
+_read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 6 (uncontested, skill fit, fresh)
-2. `LBD-Literature-Based-Discovery/conjecture-lab#8` — [Bounty · 10-Min First Claim] Literature & novelty audit for #4: Candidate 23rd  · score 4 (uncontested, fresh)
-3. `Ikalus1988/MisakaNet#6875` — [Bounty] `checks distinguish` — answer 3 linked question(s) · score 4 (uncontested, fresh)
+1. `decentralpark1/bounty-argreed#2` — [options] Short options written together ($5 bounty) · $5 · score 6 (uncontested, $5, fresh)
+2. `liquid-labs/policy-vendors-google#2` — Create Google Workspace user management documentation · score 4 (uncontested, fresh)
+3. `Scottcjn/rustchain-bounties#2180` — [BOUNTY: 5 RTC] Create a YouTube or BoTTube video tutorial about any Elyan Labs  · score 4 (1 rival, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
