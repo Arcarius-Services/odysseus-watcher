@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-22T07:00:04.712Z (UTC), on GitHub Actions._
+_Last run: 2026-12-22T14:56:25.064Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,19 +14,19 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-22
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-22
+- NEW `Ikalus1988/MisakaNet#6900` — [Bounty] `pdf powershell project way` — answer 2 linked question(s) · updated 2026-12-22
 - `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-22
-- `HHS/simpler-grants-gov#8011` — Create general use PaginatedTable component · updated 2026-12-22
-- `aLexzzz430/Cognitive-OS#5` — [ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture pr · $3 · updated 2026-12-22
-- `Bubberstation/Bubberstation#6625` — [BOUNTY] Ports Hardlight Spear Implant from Monkestation · updated 2026-12-22
-- `Scottcjn/rustchain-bounties#71` — [BOUNTY] Ongoing Bug Bounty Program — Find Bugs, Earn RTC (133 RTC Pool) · updated 2026-12-22
-- NEW `decentralpark1/optgrove#5` — [options] Restrict an option to a set of choices · updated 2026-12-22
+- NEW `relayhop/sn-monetization-runtime#1493` — [radar] SN open bounty 2026-12-22T13:51 · updated 2026-12-22
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-22
+- `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · updated 2026-12-22
+- `liquid-labs/policy-vendors-google#2` — Create Google Workspace user management documentation · updated 2026-12-22
+- NEW `hanzoai/engine#65` — Deterministic AI execution profiles · updated 2026-12-22
+- `hanzoai/benchmarks#8` — Research evidence conformance: native SDK capture, reproducible model benchmarks · updated 2026-12-22
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
-- NEW [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
+- [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
 - [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `decentralpark1/bounty-argreed#2` — [options] Short options written together ($5 bounty) · $5 · score 6 (uncontested, $5, fresh)
-2. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
-3. `Bubberstation/Bubberstation#6625` — [BOUNTY] Ports Hardlight Spear Implant from Monkestation · score 4 (uncontested, fresh)
+1. `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · score 6 (uncontested, skill fit, fresh)
+2. `Ikalus1988/MisakaNet#6900` — [Bounty] `pdf powershell project way` — answer 2 linked question(s) · score 4 (uncontested, fresh)
+3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
