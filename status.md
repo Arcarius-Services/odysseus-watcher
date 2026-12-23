@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-23T07:48:33.731Z (UTC), on GitHub Actions._
+_Last run: 2026-12-23T15:44:24.851Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,30 +14,30 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-23
-- NEW `hanzoai/engine#52` — Long-context cache selection: retrieval heads vs streaming heads · updated 2026-12-23
-- NEW `hanzoai/engine#48` — NPU-native low-bit inference for phones and AI PCs · updated 2026-12-23
-- NEW `hanzoai/cloud#15` — Permissionless Enso gateway and stateless scheduling protocol · updated 2026-12-23
 - `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-23
-- `hanzoai/cyber#6` — P0: Verify live Cyber end-to-end and integrate Zen7 defensive triage adapter · updated 2026-12-23
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-23
+- NEW `INDIGOAZUL/la-tanda-web#89` — 🔭 Chain Explorer Enhancements — 200 LTD Bounty · updated 2026-12-23
+- NEW `INDIGOAZUL/la-tanda-web#268` — [BOUNTY] Notification Center improvements: grouping + inline actions + history p · updated 2026-12-23
+- NEW `commaai/openpilot#32425` — test_models: add a test that fuzzes the tx messages · updated 2026-12-23
+- `Spectral-Finance/lux#102` — Rust Testing Framework Integration $350 · $350 · updated 2026-12-23
 - `liquid-labs/policy-vendors-google#2` — Create Google Workspace user management documentation · updated 2026-12-23
-- NEW `Scottcjn/rustchain-bounties#16472` — [BOUNTY: 20 RTC] BoTTube CI jobs hang to a 15-minute timeout and blame the contr · updated 2026-12-23
+- NEW `alwaystrueio/devx-bounties#26` — [Bounty] Test whether agents can combine payment inputs - Transaction and wallet · updated 2026-12-23
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `hanzoai/engine#52` — Long-context cache selection: retrieval heads vs streaming heads · score 4 (uncontested, fresh)
-2. `hanzoai/engine#48` — NPU-native low-bit inference for phones and AI PCs · score 4 (uncontested, fresh)
-3. `hanzoai/cloud#15` — Permissionless Enso gateway and stateless scheduling protocol · score 4 (uncontested, fresh)
+1. `alwaystrueio/devx-bounties#26` — [Bounty] Test whether agents can combine payment inputs - Transaction and wallet · score 6 (uncontested, skill fit, fresh)
+2. `alwaystrueio/devx-bounties#25` — [Bounty] Test whether agents can adapt a spending rule - Validator tooling evalu · score 6 (uncontested, skill fit, fresh)
+3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
