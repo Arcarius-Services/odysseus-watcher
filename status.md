@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-23T15:44:24.851Z (UTC), on GitHub Actions._
+_Last run: 2026-12-23T21:16:28.443Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,30 +14,30 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-23
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-23
-- NEW `INDIGOAZUL/la-tanda-web#89` — 🔭 Chain Explorer Enhancements — 200 LTD Bounty · updated 2026-12-23
-- NEW `INDIGOAZUL/la-tanda-web#268` — [BOUNTY] Notification Center improvements: grouping + inline actions + history p · updated 2026-12-23
-- NEW `commaai/openpilot#32425` — test_models: add a test that fuzzes the tx messages · updated 2026-12-23
-- `Spectral-Finance/lux#102` — Rust Testing Framework Integration $350 · $350 · updated 2026-12-23
-- `liquid-labs/policy-vendors-google#2` — Create Google Workspace user management documentation · updated 2026-12-23
-- NEW `alwaystrueio/devx-bounties#26` — [Bounty] Test whether agents can combine payment inputs - Transaction and wallet · updated 2026-12-23
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4540` — [Bounty] [BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic docume · $250 · updated 2026-12-23
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4543` — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1737 — [BOUNTY][Docs] Simplified Chinese (zh · $50 · updated 2026-12-23
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4542` — [Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified  · $75 · updated 2026-12-23
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4541` — [Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper  · $150 · updated 2026-12-23
+- NEW `digitopia376-sketch/bounty-board#91` — [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty proposal] Simplified Chinese READM · $50 · updated 2026-12-23
+- NEW `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-23
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4538` — [Bounty] [BOUNTY $400] vivirony955/ShopVerse#42 — Bounty proposal: Indonesia reg · $400 · updated 2026-12-23
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4555` — [Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bount · $875 · updated 2026-12-23
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `alwaystrueio/devx-bounties#26` — [Bounty] Test whether agents can combine payment inputs - Transaction and wallet · score 6 (uncontested, skill fit, fresh)
-2. `alwaystrueio/devx-bounties#25` — [Bounty] Test whether agents can adapt a spending rule - Validator tooling evalu · score 6 (uncontested, skill fit, fresh)
-3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+1. `zhangjiayang6835-cyber/bounty-plaza#4543` — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1737 — [BOUNTY][Docs] Simplified Chinese (zh · $50 · score 8 (uncontested, $50, skill fit, fresh)
+2. `zhangjiayang6835-cyber/bounty-plaza#4542` — [Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified  · $75 · score 8 (uncontested, $75, skill fit, fresh)
+3. `zhangjiayang6835-cyber/bounty-plaza#4541` — [Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper  · $150 · score 8 (uncontested, $150, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
