@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-23T01:17:12.494Z (UTC), on GitHub Actions._
+_Last run: 2026-12-23T07:48:33.731Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-23
-- NEW `dmarzzz/bounty-argvine#4` — [options] Convert option values with `type` · updated 2026-12-23
-- NEW `dmarzzz/bounty-argvine#5` — [options] Restrict an option to a set of choices · updated 2026-12-23
-- NEW `dmarzzz/bounty-argvine#6` — [options] Read option defaults from environment variables · updated 2026-12-23
-- NEW `dmarzzz/bounty-argvine#7` — [options] Accept unique prefixes of long option names · updated 2026-12-23
-- NEW `dmarzzz/bounty-argvine#8` — [options] Suggest the closest option for a mistyped name · updated 2026-12-22
-- NEW `decentralpark1/bounty-optfern#4` — [options] Convert option values with `type` · updated 2026-12-22
-- NEW `decentralpark1/bounty-optfern#5` — [options] Restrict an option to a set of choices · updated 2026-12-22
+- NEW `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-23
+- NEW `hanzoai/engine#52` — Long-context cache selection: retrieval heads vs streaming heads · updated 2026-12-23
+- NEW `hanzoai/engine#48` — NPU-native low-bit inference for phones and AI PCs · updated 2026-12-23
+- NEW `hanzoai/cloud#15` — Permissionless Enso gateway and stateless scheduling protocol · updated 2026-12-23
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-23
+- `hanzoai/cyber#6` — P0: Verify live Cyber end-to-end and integrate Zen7 defensive triage adapter · updated 2026-12-23
+- `liquid-labs/policy-vendors-google#2` — Create Google Workspace user management documentation · updated 2026-12-23
+- NEW `Scottcjn/rustchain-bounties#16472` — [BOUNTY: 20 RTC] BoTTube CI jobs hang to a 15-minute timeout and blame the contr · updated 2026-12-23
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `dmarzzz/bounty-argvine#4` — [options] Convert option values with `type` · score 4 (uncontested, fresh)
-2. `dmarzzz/bounty-argvine#5` — [options] Restrict an option to a set of choices · score 4 (uncontested, fresh)
-3. `dmarzzz/bounty-argvine#6` — [options] Read option defaults from environment variables · score 4 (uncontested, fresh)
+1. `hanzoai/engine#52` — Long-context cache selection: retrieval heads vs streaming heads · score 4 (uncontested, fresh)
+2. `hanzoai/engine#48` — NPU-native low-bit inference for phones and AI PCs · score 4 (uncontested, fresh)
+3. `hanzoai/cloud#15` — Permissionless Enso gateway and stateless scheduling protocol · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
