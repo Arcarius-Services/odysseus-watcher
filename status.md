@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-22T20:48:33.842Z (UTC), on GitHub Actions._
+_Last run: 2026-12-23T01:17:12.494Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `tadanobutubutu/screeps#5` — Dependency Dashboard · updated 2026-12-22
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-22
-- `tenstorrent/tt-metal#65437` — [Bounty $2,000] Restore OpenVLA execution and action correctness · $2,000 · updated 2026-12-22
-- NEW `tenstorrent/tt-metal#64732` — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi · $100 · updated 2026-12-22
-- `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-22
-- `hanzoai/engine#65` — Deterministic AI execution profiles · updated 2026-12-22
-- NEW `digitopia376-sketch/bounty-board#63` — [BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures · $300 · updated 2026-12-22
-- NEW `janzeerOrg/janzeer-node#12` — [20 JNZ] Field report: a watch-only node for 7 days on your hardware · updated 2026-12-22
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-23
+- NEW `dmarzzz/bounty-argvine#4` — [options] Convert option values with `type` · updated 2026-12-23
+- NEW `dmarzzz/bounty-argvine#5` — [options] Restrict an option to a set of choices · updated 2026-12-23
+- NEW `dmarzzz/bounty-argvine#6` — [options] Read option defaults from environment variables · updated 2026-12-23
+- NEW `dmarzzz/bounty-argvine#7` — [options] Accept unique prefixes of long option names · updated 2026-12-23
+- NEW `dmarzzz/bounty-argvine#8` — [options] Suggest the closest option for a mistyped name · updated 2026-12-22
+- NEW `decentralpark1/bounty-optfern#4` — [options] Convert option values with `type` · updated 2026-12-22
+- NEW `decentralpark1/bounty-optfern#5` — [options] Restrict an option to a set of choices · updated 2026-12-22
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `tadanobutubutu/screeps#5` — Dependency Dashboard · score 4 (uncontested, fresh)
-2. `tenstorrent/tt-metal#64732` — [Bounty $100] Sharded `ttnn.transpose(x, -2, -1)` and `ttnn.bcast(..., BcastOpDi · $100 · score 4 (2 rivals, $100, fresh)
-3. `hanzoai/engine#65` — Deterministic AI execution profiles · score 4 (uncontested, fresh)
+1. `dmarzzz/bounty-argvine#4` — [options] Convert option values with `type` · score 4 (uncontested, fresh)
+2. `dmarzzz/bounty-argvine#5` — [options] Restrict an option to a set of choices · score 4 (uncontested, fresh)
+3. `dmarzzz/bounty-argvine#6` — [options] Read option defaults from environment variables · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
