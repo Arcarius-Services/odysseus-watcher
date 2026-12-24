@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-23T21:16:28.443Z (UTC), on GitHub Actions._
+_Last run: 2026-12-24T01:51:37.597Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4540` — [Bounty] [BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic docume · $250 · updated 2026-12-23
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4543` — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1737 — [BOUNTY][Docs] Simplified Chinese (zh · $50 · updated 2026-12-23
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4542` — [Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified  · $75 · updated 2026-12-23
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4541` — [Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper  · $150 · updated 2026-12-23
-- NEW `digitopia376-sketch/bounty-board#91` — [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty proposal] Simplified Chinese READM · $50 · updated 2026-12-23
-- NEW `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-23
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4538` — [Bounty] [BOUNTY $400] vivirony955/ShopVerse#42 — Bounty proposal: Indonesia reg · $400 · updated 2026-12-23
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4555` — [Bounty] [BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bount · $875 · updated 2026-12-23
+- `tadanobutubutu/screeps#5` — Dependency Dashboard · updated 2026-12-24
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-24
+- NEW `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2026-12-24
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-24
+- NEW `Directcode2/floky-board#116` — [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agen · $50 · updated 2026-12-24
+- NEW `alfrexo95/bounty-bot#142` — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro · $50 · updated 2026-12-24
+- NEW `Directcode2/floky-board#117` — [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondpro · $50 · updated 2026-12-24
+- NEW `alfrexo95/bounty-bot#141` — 🪙 [Web3] [BOUNTY $50] bondprobe/bondprobe#70 — [Bounty prop · $50 · updated 2026-12-24
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `zhangjiayang6835-cyber/bounty-plaza#4543` — [Bounty] [BOUNTY $50] NoFxAiOS/nofx#1737 — [BOUNTY][Docs] Simplified Chinese (zh · $50 · score 8 (uncontested, $50, skill fit, fresh)
-2. `zhangjiayang6835-cyber/bounty-plaza#4542` — [Bounty] [BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified  · $75 · score 8 (uncontested, $75, skill fit, fresh)
-3. `zhangjiayang6835-cyber/bounty-plaza#4541` — [Bounty] [BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper  · $150 · score 8 (uncontested, $150, skill fit, fresh)
+1. `Directcode2/floky-board#116` — [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agen · $50 · score 8 (uncontested, $50, skill fit, fresh)
+2. `alfrexo95/bounty-bot#142` — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro · $50 · score 8 (uncontested, $50, skill fit, fresh)
+3. `Directcode2/floky-board#117` — [BOUNTY $50] alfrexo95/bounty-bot#141 — 🪙 [Web3] [BOUNTY $50] bondprobe/bondpro · $50 · score 8 (uncontested, $50, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
