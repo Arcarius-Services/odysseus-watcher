@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-24T16:25:03.943Z (UTC), on GitHub Actions._
+_Last run: 2026-12-24T21:28:57.112Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,19 +14,19 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
+- NEW `Bubberstation/Bubberstation#6625` — [TM READY] [BOUNTY] Ports Hardlight Spear Implant from Monkestation · updated 2026-12-24
+- NEW `Bubberstation/Bubberstation#6466` — [BOUNTY]ALLSTAR Weapon resprite and new lore · updated 2026-12-24
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-24
+- NEW `relayhop/sn-monetization-runtime#1498` — [radar] SN open bounty 2026-12-24T20:09 · updated 2026-12-24
+- `Solizardking/crust-svm#7` — [Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplic · updated 2026-12-24
+- `Solizardking/crust-svm#6` — [Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchma · updated 2026-12-24
 - `Solizardking/crust-svm#5` — [Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM re · updated 2026-12-24
-- `Solizardking/crust-svm#4` — [Bounty][Round 2] TCB audit of CrustSVM/Core.lean & CrustSVM/Frontend/Elab.lean  · updated 2026-12-24
-- `alwaystrueio/devx-bounties#21` — [Bounty] Resume streamed match exports across interruptions and rollbacks - Kupo · updated 2026-12-24
-- `alwaystrueio/devx-bounties#20` — [Bounty] Resolve batch UTxO status at one indexed point - Yaci Store · updated 2026-12-24
-- `alwaystrueio/devx-bounties#19` — [Bounty] Report every transaction in offline batch validation - cardano-hw-cli · updated 2026-12-24
-- `alwaystrueio/devx-bounties#18` — [Bounty] Build reversible UTxO changes for block replay - Pallas · updated 2026-12-24
-- NEW `alwaystrueio/devx-bounties#35` — [Bounty] Recover a multi-query ledger read after disconnection - Ogmios · updated 2026-12-24
-- NEW `alwaystrueio/devx-bounties#34` — [Bounty] Rebuild affected payments when a parent transaction changes - Evolution · updated 2026-12-24
+- `Solizardking/crust-svm#3` — [Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL) · updated 2026-12-24
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
-- NEW [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
+- [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
 - [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `alwaystrueio/devx-bounties#19` — [Bounty] Report every transaction in offline batch validation - cardano-hw-cli · score 6 (uncontested, skill fit, fresh)
-2. `alwaystrueio/devx-bounties#34` — [Bounty] Rebuild affected payments when a parent transaction changes - Evolution · score 6 (uncontested, skill fit, fresh)
-3. `alwaystrueio/devx-bounties#21` — [Bounty] Resume streamed match exports across interruptions and rollbacks - Kupo · score 4 (uncontested, fresh)
+1. `digitopia376-sketch/bounty-board#115` — [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendu · $7.47274 · score 6 (uncontested, $7.47274, fresh)
+2. `Bubberstation/Bubberstation#6625` — [TM READY] [BOUNTY] Ports Hardlight Spear Implant from Monkestation · score 4 (uncontested, fresh)
+3. `Bubberstation/Bubberstation#6466` — [BOUNTY]ALLSTAR Weapon resprite and new lore · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
