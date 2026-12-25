@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-24T21:28:57.112Z (UTC), on GitHub Actions._
+_Last run: 2026-12-25T01:45:09.397Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Bubberstation/Bubberstation#6625` — [TM READY] [BOUNTY] Ports Hardlight Spear Implant from Monkestation · updated 2026-12-24
-- NEW `Bubberstation/Bubberstation#6466` — [BOUNTY]ALLSTAR Weapon resprite and new lore · updated 2026-12-24
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-24
-- NEW `relayhop/sn-monetization-runtime#1498` — [radar] SN open bounty 2026-12-24T20:09 · updated 2026-12-24
-- `Solizardking/crust-svm#7` — [Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplic · updated 2026-12-24
-- `Solizardking/crust-svm#6` — [Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchma · updated 2026-12-24
-- `Solizardking/crust-svm#5` — [Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM re · updated 2026-12-24
-- `Solizardking/crust-svm#3` — [Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL) · updated 2026-12-24
+- NEW `digitopia376-sketch/bounty-board#4` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bo · $3000 · updated 2026-12-25
+- NEW `digitopia376-sketch/bounty-board#5` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · updated 2026-12-25
+- NEW `digitopia376-sketch/bounty-board#6` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000 · $3000 · updated 2026-12-25
+- NEW `digitopia376-sketch/bounty-board#22` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000 · $3000 · updated 2026-12-25
+- NEW `digitopia376-sketch/bounty-board#23` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000 · $3000 · updated 2026-12-25
+- NEW `digitopia376-sketch/bounty-board#24` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000 · $3000 · updated 2026-12-25
+- NEW `digitopia376-sketch/bounty-board#65` — [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 · $150 · updated 2026-12-25
+- NEW `alfrexo95/bounty-bot#144` — 🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [ · $7.47274 · updated 2026-12-25
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `digitopia376-sketch/bounty-board#115` — [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendu · $7.47274 · score 6 (uncontested, $7.47274, fresh)
-2. `Bubberstation/Bubberstation#6625` — [TM READY] [BOUNTY] Ports Hardlight Spear Implant from Monkestation · score 4 (uncontested, fresh)
-3. `Bubberstation/Bubberstation#6466` — [BOUNTY]ALLSTAR Weapon resprite and new lore · score 4 (uncontested, fresh)
+1. `digitopia376-sketch/bounty-board#5` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · score 8 (uncontested, $3000, skill fit, fresh)
+2. `digitopia376-sketch/bounty-board#65` — [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 · $150 · score 6 (uncontested, $150, fresh)
+3. `alfrexo95/bounty-bot#144` — 🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [ · $7.47274 · score 6 (uncontested, $7.47274, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
