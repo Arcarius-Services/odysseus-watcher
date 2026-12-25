@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-25T01:45:09.397Z (UTC), on GitHub Actions._
+_Last run: 2026-12-25T08:55:22.828Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `digitopia376-sketch/bounty-board#4` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4428 — [Bounty] 🪙 [Web3] [Bo · $3000 · updated 2026-12-25
-- NEW `digitopia376-sketch/bounty-board#5` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · updated 2026-12-25
-- NEW `digitopia376-sketch/bounty-board#6` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4426 — [Bounty] [Bounty $3000 · $3000 · updated 2026-12-25
-- NEW `digitopia376-sketch/bounty-board#22` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4436 — [Bounty] [BOUNTY $3000 · $3000 · updated 2026-12-25
-- NEW `digitopia376-sketch/bounty-board#23` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4437 — [Bounty] [BOUNTY $3000 · $3000 · updated 2026-12-25
-- NEW `digitopia376-sketch/bounty-board#24` — [BOUNTY $3000] zhangjiayang6835-cyber/bounty-plaza#4435 — [Bounty] [BOUNTY $3000 · $3000 · updated 2026-12-25
-- NEW `digitopia376-sketch/bounty-board#65` — [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 · $150 · updated 2026-12-25
-- NEW `alfrexo95/bounty-bot#144` — 🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [ · $7.47274 · updated 2026-12-25
+- NEW `hanzoai/vfs#61` — [Bounty #4] Similarity-clustered immutable images · visor / vfs (RubikFS) · updated 2026-12-25
+- NEW `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-25
+- NEW `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-25
+- `Solizardking/crust-svm#5` — [Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM re · updated 2026-12-25
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4563` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [We · $50 · updated 2026-12-25
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4562` — [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Ke · $50 · updated 2026-12-25
+- NEW `Bx1-dev/bounty-board#118` — [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agen · $50 · updated 2026-12-25
+- NEW `Bx1-dev/bounty-board#117` — [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUN · $50 · updated 2026-12-25
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `digitopia376-sketch/bounty-board#5` — [BOUNTY $3000] alfrexo95/bounty-bot#132 — 🪙 [Web3] [Bounty $3000] Fix ttnn.line · $3000 · score 8 (uncontested, $3000, skill fit, fresh)
-2. `digitopia376-sketch/bounty-board#65` — [BOUNTY $150] bad-antics/lateralus-lang#2073 — [bounty] rosetta-20 · $150 · score 6 (uncontested, $150, fresh)
-3. `alfrexo95/bounty-bot#144` — 🪙 [Web3] [BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [ · $7.47274 · score 6 (uncontested, $7.47274, fresh)
+1. `zhangjiayang6835-cyber/bounty-plaza#4562` — [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Ke · $50 · score 8 (uncontested, $50, skill fit, fresh)
+2. `Bx1-dev/bounty-board#118` — [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agen · $50 · score 8 (uncontested, $50, skill fit, fresh)
+3. `zhangjiayang6835-cyber/bounty-plaza#4563` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [We · $50 · score 6 (uncontested, $50, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
