@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-25T08:55:22.828Z (UTC), on GitHub Actions._
+_Last run: 2026-12-25T16:29:41.342Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `hanzoai/vfs#61` — [Bounty #4] Similarity-clustered immutable images · visor / vfs (RubikFS) · updated 2026-12-25
-- NEW `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-25
-- NEW `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-25
-- `Solizardking/crust-svm#5` — [Bounty][Round 2] New real-world .crust program with proved ensures & LiteSVM re · updated 2026-12-25
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4563` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [We · $50 · updated 2026-12-25
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4562` — [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Ke · $50 · updated 2026-12-25
-- NEW `Bx1-dev/bounty-board#118` — [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agen · $50 · updated 2026-12-25
-- NEW `Bx1-dev/bounty-board#117` — [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUN · $50 · updated 2026-12-25
+- `Solizardking/crust-svm#6` — [Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchma · updated 2026-12-25
+- NEW `INDIGOAZUL/la-tanda-web#445` — [BUG] Settings tabs overlap on phones (configuracion.html) · updated 2026-12-25
+- NEW `hanzoai/index#23` — Visual document retrieval for scientific PDFs, figures and tables (ColPali) · updated 2026-12-25
+- NEW `INDIGOAZUL/la-tanda-web#268` — [BOUNTY] Notification Center improvements: grouping + inline actions + history p · updated 2026-12-25
+- NEW `Scottcjn/rustchain-bounties#100` — [BOUNTY] Discovery Mode — Find Elyan Labs Software, Open PRs, Earn RTC · updated 2026-12-25
+- NEW `hanzoai/research#9` — Community bounty: World-model and continual-learning literature review · updated 2026-12-25
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-25
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-25
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `zhangjiayang6835-cyber/bounty-plaza#4562` — [Bounty] [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Ke · $50 · score 8 (uncontested, $50, skill fit, fresh)
-2. `Bx1-dev/bounty-board#118` — [BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agen · $50 · score 8 (uncontested, $50, skill fit, fresh)
-3. `zhangjiayang6835-cyber/bounty-plaza#4563` — [Bounty] [BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [We · $50 · score 6 (uncontested, $50, fresh)
+1. `INDIGOAZUL/la-tanda-web#445` — [BUG] Settings tabs overlap on phones (configuracion.html) · score 4 (uncontested, fresh)
+2. `Scottcjn/rustchain-bounties#100` — [BOUNTY] Discovery Mode — Find Elyan Labs Software, Open PRs, Earn RTC · score 4 (uncontested, fresh)
+3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
