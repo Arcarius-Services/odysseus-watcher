@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-25T16:29:41.342Z (UTC), on GitHub Actions._
+_Last run: 2026-12-25T21:33:58.696Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,30 +14,30 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `Solizardking/crust-svm#6` — [Bounty][Round 2] Adversarial fuzzing, ELF/spec mutation suite & CU/size benchma · updated 2026-12-25
-- NEW `INDIGOAZUL/la-tanda-web#445` — [BUG] Settings tabs overlap on phones (configuracion.html) · updated 2026-12-25
-- NEW `hanzoai/index#23` — Visual document retrieval for scientific PDFs, figures and tables (ColPali) · updated 2026-12-25
-- NEW `INDIGOAZUL/la-tanda-web#268` — [BOUNTY] Notification Center improvements: grouping + inline actions + history p · updated 2026-12-25
-- NEW `Scottcjn/rustchain-bounties#100` — [BOUNTY] Discovery Mode — Find Elyan Labs Software, Open PRs, Earn RTC · updated 2026-12-25
-- NEW `hanzoai/research#9` — Community bounty: World-model and continual-learning literature review · updated 2026-12-25
+- NEW `Bx1-dev/bounty-board#121` — [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: do · $100 · updated 2026-12-25
+- NEW `Bx1-dev/bounty-board#119` — [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example]  · $75 · updated 2026-12-25
+- NEW `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · updated 2026-12-25
+- `hanzoai/engine#66` — Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side) · updated 2026-12-25
 - `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-25
-- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-25
+- `aLexzzz430/Cognitive-OS#5` — [ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture pr · $3 · updated 2026-12-25
+- `Solizardking/crust-svm#3` — [Bounty][Round 2] Cross-platform reproduction & leanchecker audit (0.25 SOL) · updated 2026-12-25
+- NEW `decentralpark1/bounty-optfern#1` — [options] Options that can be given more than once · updated 2026-12-25
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `INDIGOAZUL/la-tanda-web#445` — [BUG] Settings tabs overlap on phones (configuracion.html) · score 4 (uncontested, fresh)
-2. `Scottcjn/rustchain-bounties#100` — [BOUNTY] Discovery Mode — Find Elyan Labs Software, Open PRs, Earn RTC · score 4 (uncontested, fresh)
-3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+1. `Bx1-dev/bounty-board#121` — [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-Started: do · $100 · score 8 (uncontested, $100, skill fit, fresh)
+2. `Bx1-dev/bounty-board#119` — [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example]  · $75 · score 8 (uncontested, $75, skill fit, fresh)
+3. `hanzoai/engine#69` — Confidential GPU inference and remote attestation client · score 6 (uncontested, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
