@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-26T15:14:51.747Z (UTC), on GitHub Actions._
+_Last run: 2026-12-26T19:40:43.298Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `SPLURT-Station/S.P.L.U.R.T-tg#1483` — [BOUNTY] Suggestion #1384 · updated 2026-12-26
-- `INDIGOAZUL/la-tanda-web#445` — [BUG] Settings tabs overlap on phones (configuracion.html) · updated 2026-12-26
-- NEW `INDIGOAZUL/la-tanda-web#51` — 🚩 Content Report/Flag System — 250 LTD Bounty · updated 2026-12-26
-- NEW `INDIGOAZUL/la-tanda-web#88` — 🎓 Onboarding Tour / First-Time User Flow — 300 LTD Bounty · updated 2026-12-26
-- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-26
-- NEW `janzeerOrg/janzeer-cli#13` — [50 JNZ] Native macOS build of jz in CI · updated 2026-12-26
+- NEW `Bx1-dev/bounty-board#149` — [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial · $25 · updated 2026-12-26
 - `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-26
-- `hanzoai/index#23` — Visual document retrieval for scientific PDFs, figures and tables (ColPali) · updated 2026-12-26
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-26
+- NEW `Bx1-dev/bounty-board#148` — [BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay sc · $100 · updated 2026-12-26
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4586` — [Bounty] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP- · $20000 · updated 2026-12-26
+- NEW `tadanobutubutu/screeps#5` — Dependency Dashboard · updated 2026-12-26
+- `hanzoai/vfs#61` — [Bounty #4] Similarity-clustered immutable images · visor / vfs (RubikFS) · updated 2026-12-26
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4585` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2987 — [bounty] Python port of a · $25 · updated 2026-12-26
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,13 +31,13 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `SPLURT-Station/S.P.L.U.R.T-tg#1483` — [BOUNTY] Suggestion #1384 · score 4 (uncontested, fresh)
-2. `INDIGOAZUL/la-tanda-web#445` — [BUG] Settings tabs overlap on phones (configuracion.html) · score 4 (uncontested, fresh)
-3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+1. `zhangjiayang6835-cyber/bounty-plaza#4584` — [Bounty] [BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README · $100 · score 8 (uncontested, $100, skill fit, fresh)
+2. `Bx1-dev/bounty-board#149` — [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial · $25 · score 6 (uncontested, $25, fresh)
+3. `Bx1-dev/bounty-board#148` — [BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay sc · $100 · score 6 (uncontested, $100, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
