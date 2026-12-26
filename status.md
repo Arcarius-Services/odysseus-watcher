@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-26T01:43:28.489Z (UTC), on GitHub Actions._
+_Last run: 2026-12-26T08:33:47.480Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Bx1-dev/bounty-board#126` — [BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — detect long · $25 · updated 2026-12-26
-- NEW `hanzoai/engine#87` — Model-loading IO templates (MAIO) · updated 2026-12-26
-- NEW `zoo-apps/papers#10` — Decentralized experience ledger · updated 2026-12-26
-- `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-26
-- NEW `Bx1-dev/bounty-board#124` — [BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.ltl tutori · $25 · updated 2026-12-26
+- NEW `Bx1-dev/bounty-board#139` — [BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left · $25 · updated 2026-12-26
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-26
+- `hanzoai/research#6` — Community bounty: Persistent local belief graphs and multimodal event evaluation · updated 2026-12-26
+- NEW `Bx1-dev/bounty-board#138` — [BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row p · $25 · updated 2026-12-26
 - `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-26
-- NEW `Spectral-Finance/lux#94` — Rust Core Integration Setup $500 · $500 · updated 2026-12-26
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4566` — [Bounty] [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][ · $75 · updated 2026-12-26
+- NEW `Bx1-dev/bounty-board#137` — [BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — batch photo · $25 · updated 2026-12-26
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4573` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — de · $25 · updated 2026-12-26
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4574` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.l · $25 · updated 2026-12-26
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `zhangjiayang6835-cyber/bounty-plaza#4566` — [Bounty] [BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][ · $75 · score 8 (uncontested, $75, skill fit, fresh)
-2. `zhangjiayang6835-cyber/bounty-plaza#4565` — [Bounty] [BOUNTY $100] fastify/fastify#7475 — [Docs + bounty request] Getting-St · $100 · score 8 (uncontested, $100, skill fit, fresh)
-3. `Bx1-dev/bounty-board#126` — [BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — detect long · $25 · score 6 (uncontested, $25, fresh)
+1. `Bx1-dev/bounty-board#136` — [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extr · $50 · score 8 (uncontested, $50, skill fit, fresh)
+2. `Bx1-dev/bounty-board#139` — [BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left · $25 · score 6 (uncontested, $25, fresh)
+3. `Bx1-dev/bounty-board#138` — [BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row p · $25 · score 6 (uncontested, $25, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
