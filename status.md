@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-26T08:33:47.480Z (UTC), on GitHub Actions._
+_Last run: 2026-12-26T15:14:51.747Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Bx1-dev/bounty-board#139` — [BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left · $25 · updated 2026-12-26
+- NEW `SPLURT-Station/S.P.L.U.R.T-tg#1483` — [BOUNTY] Suggestion #1384 · updated 2026-12-26
+- `INDIGOAZUL/la-tanda-web#445` — [BUG] Settings tabs overlap on phones (configuracion.html) · updated 2026-12-26
+- NEW `INDIGOAZUL/la-tanda-web#51` — 🚩 Content Report/Flag System — 250 LTD Bounty · updated 2026-12-26
+- NEW `INDIGOAZUL/la-tanda-web#88` — 🎓 Onboarding Tour / First-Time User Flow — 300 LTD Bounty · updated 2026-12-26
 - `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-26
-- `hanzoai/research#6` — Community bounty: Persistent local belief graphs and multimodal event evaluation · updated 2026-12-26
-- NEW `Bx1-dev/bounty-board#138` — [BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row p · $25 · updated 2026-12-26
+- NEW `janzeerOrg/janzeer-cli#13` — [50 JNZ] Native macOS build of jz in CI · updated 2026-12-26
 - `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-26
-- NEW `Bx1-dev/bounty-board#137` — [BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — batch photo · $25 · updated 2026-12-26
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4573` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — de · $25 · updated 2026-12-26
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4574` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.l · $25 · updated 2026-12-26
+- `hanzoai/index#23` — Visual document retrieval for scientific PDFs, figures and tables (ColPali) · updated 2026-12-26
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `Bx1-dev/bounty-board#136` — [BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extr · $50 · score 8 (uncontested, $50, skill fit, fresh)
-2. `Bx1-dev/bounty-board#139` — [BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left · $25 · score 6 (uncontested, $25, fresh)
-3. `Bx1-dev/bounty-board#138` — [BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row p · $25 · score 6 (uncontested, $25, fresh)
+1. `SPLURT-Station/S.P.L.U.R.T-tg#1483` — [BOUNTY] Suggestion #1384 · score 4 (uncontested, fresh)
+2. `INDIGOAZUL/la-tanda-web#445` — [BUG] Settings tabs overlap on phones (configuracion.html) · score 4 (uncontested, fresh)
+3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
