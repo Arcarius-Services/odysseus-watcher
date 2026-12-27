@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-26T23:00:02.141Z (UTC), on GitHub Actions._
+_Last run: 2026-12-27T02:29:22.574Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,19 +14,19 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `microg/GmsCore#2843` — [BOUNTY] WearOS Support [$2340] · $2340 · updated 2026-12-26
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-26
-- NEW `Bx1-dev/bounty-board#152` — [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port —  · $25 · updated 2026-12-26
-- NEW `Bx1-dev/bounty-board#151` — [BOUNTY $25] bad-antics/lateralus-lang#3007 — [bounty] Python port — Cricket sco · $25 · updated 2026-12-26
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4589` — [Bounty] 🪙 [Web3] [BOUNTY $20000] Solizardking/Crust#766 — [Imperial · $20000 · updated 2026-12-26
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4587` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3003 — [bounty] Python port — IS · $25 · updated 2026-12-26
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4588` — [Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] So · $20000 · updated 2026-12-26
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4590` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize · $25 · updated 2026-12-26
+- NEW `Scottcjn/rustchain-bounties#13949` — [EASY BOUNTY: 2 RTC] Add a RustChain Badge to Any Project README · updated 2026-12-27
+- NEW `Solizardking/Crust#816` — [Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance ( · updated 2026-12-27
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-27
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-27
+- NEW `auscaster/frantic-board#476` — Frantic bounty #136: Add a newly launched startup to Stompstart · updated 2026-12-27
+- NEW `Ikalus1988/MisakaNet#7059` — [Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 +  · $0 · updated 2026-12-27
+- NEW `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · updated 2026-12-27
+- NEW `Solizardking/Crust#814` — [Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL) · updated 2026-12-27
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
-- NEW [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
+- [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
 - [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `zhangjiayang6835-cyber/bounty-plaza#4588` — [Bounty] [BOUNTY $20000] alfrexo95/bounty-bot#146 — 🪙 [Web3] [BOUNTY $20000] So · $20000 · score 8 (uncontested, $20000, skill fit, fresh)
-2. `Bx1-dev/bounty-board#152` — [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port —  · $25 · score 6 (uncontested, $25, fresh)
-3. `Bx1-dev/bounty-board#151` — [BOUNTY $25] bad-antics/lateralus-lang#3007 — [bounty] Python port — Cricket sco · $25 · score 6 (uncontested, $25, fresh)
+1. `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · score 6 (uncontested, skill fit, fresh)
+2. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+3. `auscaster/frantic-board#476` — Frantic bounty #136: Add a newly launched startup to Stompstart · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
