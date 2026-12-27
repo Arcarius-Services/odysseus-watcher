@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-27T02:29:22.574Z (UTC), on GitHub Actions._
+_Last run: 2026-12-27T09:24:02.862Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Scottcjn/rustchain-bounties#13949` — [EASY BOUNTY: 2 RTC] Add a RustChain Badge to Any Project README · updated 2026-12-27
-- NEW `Solizardking/Crust#816` — [Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance ( · updated 2026-12-27
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-27
+- NEW `Bx1-dev/bounty-board#165` — [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box r · $25 · updated 2026-12-27
+- NEW `Ikalus1988/MisakaNet#7100` — [Bounty][$0][content] 补齐 lesson 缺失的标准结构段（91 篇缺 Problem / Root Cause / Fix / Veri · $0 · updated 2026-12-27
+- NEW `Ikalus1988/MisakaNet#7099` — [Bounty][$0][content] 补厚偏薄 lesson：正文 <600 字符的 119 篇（对应 GSC「已抓取未编入索引」） · $0 · updated 2026-12-27
 - `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-27
-- NEW `auscaster/frantic-board#476` — Frantic bounty #136: Add a newly launched startup to Stompstart · updated 2026-12-27
-- NEW `Ikalus1988/MisakaNet#7059` — [Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 +  · $0 · updated 2026-12-27
-- NEW `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · updated 2026-12-27
-- NEW `Solizardking/Crust#814` — [Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL) · updated 2026-12-27
+- `Solizardking/Crust#813` — [Crust DeFAI bounty] DEFAI-03: Raydium and Orca farm discovery and provenance (0 · updated 2026-12-27
+- NEW `Bx1-dev/bounty-board#164` — [BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: w · $25 · updated 2026-12-27
+- `Scottcjn/rustchain-bounties#13949` — [EASY BOUNTY: 2 RTC] Add a RustChain Badge to Any Project README · updated 2026-12-27
+- `Ikalus1988/MisakaNet#6971` — [Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭） · $0 · updated 2026-12-27
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · score 6 (uncontested, skill fit, fresh)
-2. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
-3. `auscaster/frantic-board#476` — Frantic bounty #136: Add a newly launched startup to Stompstart · score 4 (uncontested, fresh)
+1. `Bx1-dev/bounty-board#165` — [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box r · $25 · score 6 (uncontested, $25, fresh)
+2. `Bx1-dev/bounty-board#164` — [BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: w · $25 · score 6 (uncontested, $25, fresh)
+3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
