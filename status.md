@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-27T16:36:19.383Z (UTC), on GitHub Actions._
+_Last run: 2026-12-27T20:58:41.092Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `Bx1-dev/bounty-board#165` — [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box r · $25 · updated 2026-12-27
-- `Solizardking/Crust#812` — [Crust DeFAI bounty] DEFAI-02: Crust stake accounting and proof receipts (0.25 S · updated 2026-12-27
-- NEW `relayhop/sn-monetization-runtime#1507` — [radar] SN open bounty 2026-12-27T16:01 · updated 2026-12-27
-- `Solizardking/Crust#820` — [Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 S · updated 2026-12-27
-- `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · updated 2026-12-27
+- `Solizardking/Crust#816` — [Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance ( · updated 2026-12-27
+- `zhangjiayang6835-cyber/bounty-plaza#4606` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sp · $25 · updated 2026-12-27
+- `zhangjiayang6835-cyber/bounty-plaza#4607` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3096 — [Feature]: [bounty] Pytho · $25 · updated 2026-12-27
+- `zhangjiayang6835-cyber/bounty-plaza#4609` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — wh · $25 · updated 2026-12-27
+- NEW `relayhop/sn-monetization-runtime#1508` — [radar] SN open bounty 2026-12-27T20:34 · updated 2026-12-27
+- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-27
+- `zhangjiayang6835-cyber/bounty-plaza#4608` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3093 — [bounty] Python port — co · $25 · updated 2026-12-27
 - `Solizardking/Crust#814` — [Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL) · updated 2026-12-27
-- `Solizardking/Crust#813` — [Crust DeFAI bounty] DEFAI-03: Raydium and Orca farm discovery and provenance (0 · updated 2026-12-27
-- `zhangjiayang6835-cyber/bounty-plaza#4573` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — de · $25 · updated 2026-12-27
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · score 6 (uncontested, skill fit, fresh)
-2. `Bx1-dev/bounty-board#165` — [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box r · $25 · score 4 (1 rival, $25, fresh)
-3. `Solizardking/Crust#812` — [Crust DeFAI bounty] DEFAI-02: Crust stake accounting and proof receipts (0.25 S · score 4 (uncontested, fresh)
+1. `zhangjiayang6835-cyber/bounty-plaza#4606` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sp · $25 · score 6 (uncontested, $25, fresh)
+2. `zhangjiayang6835-cyber/bounty-plaza#4607` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3096 — [Feature]: [bounty] Pytho · $25 · score 6 (uncontested, $25, fresh)
+3. `zhangjiayang6835-cyber/bounty-plaza#4609` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — wh · $25 · score 6 (uncontested, $25, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
