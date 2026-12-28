@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-27T20:58:41.092Z (UTC), on GitHub Actions._
+_Last run: 2026-12-28T00:57:34.397Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,30 +14,30 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
+- NEW `Bx1-dev/bounty-board#175` — [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked · $2665.98 · updated 2026-12-28
+- NEW `relayhop/sn-monetization-runtime#1509` — [radar] SN open bounty 2026-12-28T00:55 · updated 2026-12-28
+- `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · updated 2026-12-28
+- NEW `Bx1-dev/bounty-board#174` — [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50) · $200 · updated 2026-12-28
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-28
+- `Solizardking/Crust#814` — [Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL) · updated 2026-12-28
 - `Solizardking/Crust#816` — [Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance ( · updated 2026-12-27
-- `zhangjiayang6835-cyber/bounty-plaza#4606` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sp · $25 · updated 2026-12-27
-- `zhangjiayang6835-cyber/bounty-plaza#4607` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3096 — [Feature]: [bounty] Pytho · $25 · updated 2026-12-27
-- `zhangjiayang6835-cyber/bounty-plaza#4609` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — wh · $25 · updated 2026-12-27
-- NEW `relayhop/sn-monetization-runtime#1508` — [radar] SN open bounty 2026-12-27T20:34 · updated 2026-12-27
-- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-27
-- `zhangjiayang6835-cyber/bounty-plaza#4608` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3093 — [bounty] Python port — co · $25 · updated 2026-12-27
-- `Solizardking/Crust#814` — [Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL) · updated 2026-12-27
+- `Solizardking/Crust#820` — [Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 S · updated 2026-12-27
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `zhangjiayang6835-cyber/bounty-plaza#4606` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sp · $25 · score 6 (uncontested, $25, fresh)
-2. `zhangjiayang6835-cyber/bounty-plaza#4607` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3096 — [Feature]: [bounty] Pytho · $25 · score 6 (uncontested, $25, fresh)
-3. `zhangjiayang6835-cyber/bounty-plaza#4609` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — wh · $25 · score 6 (uncontested, $25, fresh)
+1. `Bx1-dev/bounty-board#175` — [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked · $2665.98 · score 6 (uncontested, $2665.98, fresh)
+2. `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · score 6 (uncontested, skill fit, fresh)
+3. `Bx1-dev/bounty-board#174` — [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50) · $200 · score 6 (uncontested, $200, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
