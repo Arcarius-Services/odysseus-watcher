@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-28T00:57:34.397Z (UTC), on GitHub Actions._
+_Last run: 2026-12-28T07:59:10.778Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,30 +14,30 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `Bx1-dev/bounty-board#175` — [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked · $2665.98 · updated 2026-12-28
-- NEW `relayhop/sn-monetization-runtime#1509` — [radar] SN open bounty 2026-12-28T00:55 · updated 2026-12-28
-- `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · updated 2026-12-28
-- NEW `Bx1-dev/bounty-board#174` — [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50) · $200 · updated 2026-12-28
+- NEW `relayhop/sn-monetization-runtime#1510` — [radar] SN open bounty 2026-12-28T07:58 · updated 2026-12-28
 - `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-28
-- `Solizardking/Crust#814` — [Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL) · updated 2026-12-28
-- `Solizardking/Crust#816` — [Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance ( · updated 2026-12-27
-- `Solizardking/Crust#820` — [Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 S · updated 2026-12-27
+- NEW `hanzoai/engine#65` — Deterministic AI execution profiles · updated 2026-12-28
+- NEW `shanalikhan/code-settings-sync#143` — Considering disabled extensions · updated 2026-12-28
+- `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2026-12-28
+- NEW `Bx1-dev/bounty-board#181` — [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest · $250 · updated 2026-12-28
+- `Solizardking/Crust#820` — [Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 S · updated 2026-12-28
+- `Solizardking/Crust#816` — [Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance ( · updated 2026-12-28
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `Bx1-dev/bounty-board#175` — [BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked · $2665.98 · score 6 (uncontested, $2665.98, fresh)
+1. `Bx1-dev/bounty-board#181` — [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest · $250 · score 6 (uncontested, $250, fresh)
 2. `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · score 6 (uncontested, skill fit, fresh)
-3. `Bx1-dev/bounty-board#174` — [BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50) · $200 · score 6 (uncontested, $200, fresh)
+3. `relayhop/sn-monetization-runtime#1510` — [radar] SN open bounty 2026-12-28T07:58 · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
