@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-28T07:59:10.778Z (UTC), on GitHub Actions._
+_Last run: 2026-12-28T18:55:32.114Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `relayhop/sn-monetization-runtime#1510` — [radar] SN open bounty 2026-12-28T07:58 · updated 2026-12-28
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-28
-- NEW `hanzoai/engine#65` — Deterministic AI execution profiles · updated 2026-12-28
-- NEW `shanalikhan/code-settings-sync#143` — Considering disabled extensions · updated 2026-12-28
-- `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2026-12-28
-- NEW `Bx1-dev/bounty-board#181` — [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest · $250 · updated 2026-12-28
-- `Solizardking/Crust#820` — [Crust DeFAI bounty] DEFAI-07: reBase public evidence and exit assurance (0.25 S · updated 2026-12-28
-- `Solizardking/Crust#816` — [Crust DeFAI bounty] DEFAI-06: Read-only DeFAI MCP and independent conformance ( · updated 2026-12-28
+- NEW `relayhop/sn-monetization-runtime#1512` — [radar] SN open bounty 2026-12-28T18:54 · updated 2026-12-28
+- `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · updated 2026-12-28
+- NEW `Bx1-dev/bounty-board#189` — [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec · $25 · updated 2026-12-28
+- NEW `openhab/openhab-distro#791` — Introduce Basic Auth on HTTP server · updated 2026-12-28
+- NEW `Nobayprotocol/Nobay-Protocol#2` — Build Listing Discovery Engine (PWA or React UI) · updated 2026-12-28
+- NEW `OphirPay/OphirPay#1895` — feat(ui): add search and memo filter in ScheduledPaymentsList · updated 2026-12-28
+- NEW `OphirPay/OphirPay#1894` — feat(ui): add copy-to-clipboard feedback tooltip on recipient addresses in Batch · updated 2026-12-28
+- NEW `Bx1-dev/bounty-board#196` — [BOUNTY $25] bad-antics/lateralus-lang#3294 — [bounty] Python port — ten-pin bow · $25 · updated 2026-12-28
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `Bx1-dev/bounty-board#181` — [BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest · $250 · score 6 (uncontested, $250, fresh)
-2. `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · score 6 (uncontested, skill fit, fresh)
-3. `relayhop/sn-monetization-runtime#1510` — [radar] SN open bounty 2026-12-28T07:58 · score 4 (uncontested, fresh)
+1. `Solizardking/Crust#815` — [Crust DeFAI bounty] DEFAI-05: Human-controlled Devnet Studio workflow (0.25 SOL · score 6 (uncontested, skill fit, fresh)
+2. `relayhop/sn-monetization-runtime#1512` — [radar] SN open bounty 2026-12-28T18:54 · score 4 (uncontested, fresh)
+3. `Bx1-dev/bounty-board#189` — [BOUNTY $25] bad-antics/lateralus-lang#3274 — [bounty] stdlib.csv tutorial — rec · $25 · score 4 (2 rivals, $25, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
