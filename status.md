@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-29T09:58:38.860Z (UTC), on GitHub Actions._
+_Last run: 2026-12-29T17:55:27.193Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `zhangjiayang6835-cyber/bounty-plaza#4594` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Pytho · $25 · updated 2026-12-29
-- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-29
 - `hanzoai/research#9` — Community bounty: World-model and continual-learning literature review · updated 2026-12-29
-- `claude-builders-bounty/claude-builders-bounty#4` — [BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structu · $150 · updated 2026-12-29
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-29
-- NEW `zoo-apps/papers#7` — Thinking Chains: proof-carrying research execution (canonical receipt) · updated 2026-12-29
-- NEW `Scottcjn/rustchain-bounties#517` — [Bounty] Block Explorer Bug Hunt - 1 RTC · updated 2026-12-29
-- `Scottcjn/rustchain-bounties#520` — [Achievement] Bug Hunter - Find a Real Bug - 2 RTC · updated 2026-12-29
+- `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-29
+- `hanzoai/research#6` — Community bounty: Persistent local belief graphs and multimodal event evaluation · updated 2026-12-29
+- NEW `weilixiong/zeroeye#1` — [$30 BOUNTY] [Python] Fix HighMemoryUsage alert ratio expression · $30 · updated 2026-12-29
+- NEW `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-29
+- NEW `SPLURT-Station/S.P.L.U.R.T-tg#109` — [BOUNTY] Genital size completion/respriting $100+ · $100 · updated 2026-12-29
+- NEW `sharmiaalono/go-github#5` — 🎯 Fix pagination inconsistency and parameter handling when `ListOptions.PerPage · updated 2026-12-29
+- `microg/GmsCore#2843` — [BOUNTY] WearOS Support [$2340] · $2340 · updated 2026-12-29
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,13 +31,13 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `claude-builders-bounty/claude-builders-bounty#4` — [BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structu · $150 · score 6 (2 rivals, $150, skill fit, fresh)
-2. `zhangjiayang6835-cyber/bounty-plaza#4594` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Pytho · $25 · score 4 (1 rival, $25, fresh)
-3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+1. `SPLURT-Station/S.P.L.U.R.T-tg#109` — [BOUNTY] Genital size completion/respriting $100+ · $100 · score 6 (uncontested, $100, fresh)
+2. `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · score 4 (2 rivals, skill fit, fresh)
+3. `microg/GmsCore#2843` — [BOUNTY] WearOS Support [$2340] · $2340 · score 4 (1 rival, $2340, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
