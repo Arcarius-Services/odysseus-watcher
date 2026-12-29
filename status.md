@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-29T02:20:28.310Z (UTC), on GitHub Actions._
+_Last run: 2026-12-29T09:58:38.860Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `relayhop/sn-monetization-runtime#1513` — [radar] SN open bounty 2026-12-29T02:19 · updated 2026-12-29
-- `Solizardking/Crust#814` — [Crust DeFAI bounty] DEFAI-04: LP accounting and reward distribution (0.25 SOL) · updated 2026-12-29
-- NEW `claude-builders-bounty/claude-builders-bounty#4` — [BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structu · $150 · updated 2026-12-29
-- NEW `hanzoai/engine#91` — Incremental GPU checkpointing for paused jobs (GCR) · updated 2026-12-29
-- NEW `Scottcjn/rustchain-bounties#13224` — [BOUNTY: up to 17 RTC · 67 RTC pool] Tear apart RIP-0301 — paid design critique · updated 2026-12-29
-- NEW `Scottcjn/rustchain-bounties#100` — [BOUNTY] Discovery Mode — Find Elyan Labs Software, Open PRs, Earn RTC · updated 2026-12-29
+- `zhangjiayang6835-cyber/bounty-plaza#4594` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Pytho · $25 · updated 2026-12-29
 - `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-29
-- NEW `Scottcjn/rustchain-bounties#753` — [BOUNTY: 5-10 RTC] BoTTube OEmbed Protocol — Rich Link Previews Everywhere · updated 2026-12-29
+- `hanzoai/research#9` — Community bounty: World-model and continual-learning literature review · updated 2026-12-29
+- `claude-builders-bounty/claude-builders-bounty#4` — [BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structu · $150 · updated 2026-12-29
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-29
+- NEW `zoo-apps/papers#7` — Thinking Chains: proof-carrying research execution (canonical receipt) · updated 2026-12-29
+- NEW `Scottcjn/rustchain-bounties#517` — [Bounty] Block Explorer Bug Hunt - 1 RTC · updated 2026-12-29
+- `Scottcjn/rustchain-bounties#520` — [Achievement] Bug Hunter - Find a Real Bug - 2 RTC · updated 2026-12-29
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,13 +31,13 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
 1. `claude-builders-bounty/claude-builders-bounty#4` — [BOUNTY $150] AGENT: Claude Code sub-agent that reviews a PR and posts a structu · $150 · score 6 (2 rivals, $150, skill fit, fresh)
-2. `relayhop/sn-monetization-runtime#1513` — [radar] SN open bounty 2026-12-29T02:19 · score 4 (uncontested, fresh)
-3. `Scottcjn/rustchain-bounties#100` — [BOUNTY] Discovery Mode — Find Elyan Labs Software, Open PRs, Earn RTC · score 4 (uncontested, fresh)
+2. `zhangjiayang6835-cyber/bounty-plaza#4594` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Pytho · $25 · score 4 (1 rival, $25, fresh)
+3. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
