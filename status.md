@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-30T11:16:03.032Z (UTC), on GitHub Actions._
+_Last run: 2026-12-30T18:41:46.683Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `hanzoai/vfs#38` — Decentralized model distribution and provenance · updated 2026-12-30
-- `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-30
-- NEW `warpspeedopen-source/warpspeed-bounties#5` — [PAID BOUNTY - $660] Inline Image Editing · $660 · updated 2026-12-30
-- `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2026-12-30
-- NEW `atharvnaik1/ipaship-audit#2` — Bounty: Design a Logo for ipaship  · updated 2026-12-30
-- NEW `copperheadhq/copperhead#66` — Bounty: end-to-end test copperhead create (brief → clean full run) + findings re · updated 2026-12-30
-- NEW `zoo-apps/papers#8` — Open evidence and reasoning verification · updated 2026-12-30
 - `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-30
+- NEW `mergeos-bounties/mergeos#64` — [300 MRG per PR] Test submitted PRs and verify bounty evidence · updated 2026-12-30
+- NEW `hanzoai/engine#63` — Inference optimization roadmap and scorecard · updated 2026-12-30
+- `Spectral-Finance/lux#99` — LLM Provider Abstraction Layer $600 · $600 · updated 2026-12-30
+- `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-30
+- NEW `hanzoai/vfs#65` — [Bounty #8] Transparent FUSE daemon recovery · visor (Ananke) · updated 2026-12-30
+- NEW `zoo-apps/papers#12` — Open decentralized inference network · updated 2026-12-30
+- NEW `hanzoai/ml#42` — Fused Gated DeltaNet and recurrent-state kernels · updated 2026-12-30
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `hanzoai/vfs#38` — Decentralized model distribution and provenance · score 4 (uncontested, fresh)
-2. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
-3. `zen8labs/Credenza#4` — [Bounty $0] List GameCube .dol homebrew in the library · $0 · score 4 (uncontested, fresh)
+1. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+2. `zoo-apps/papers#12` — Open decentralized inference network · score 4 (uncontested, fresh)
+3. `hanzoai/ml#42` — Fused Gated DeltaNet and recurrent-state kernels · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
