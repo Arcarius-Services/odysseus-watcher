@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-29T23:28:53.436Z (UTC), on GitHub Actions._
+_Last run: 2026-12-30T03:42:51.376Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,19 +14,19 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `weilixiong/zeroeye#1` — [$30 BOUNTY] [Python] Fix HighMemoryUsage alert ratio expression · $30 · updated 2026-12-29
-- `Scottcjn/rustchain-bounties#16471` — [BOUNTY: 35 RTC + 10/defect] Audit the payout pipeline for silent-success failur · updated 2026-12-29
-- NEW `warpspeedopen-source/warpspeed-bounties#6` — [PAID BOUNTY - $660] Enhanced Image Preview · $660 · updated 2026-12-29
-- `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2026-12-29
-- NEW `Solizardking/Crust#813` — [Crust DeFAI bounty] DEFAI-03: Raydium and Orca farm discovery and provenance (0 · updated 2026-12-29
-- NEW `hanzoai/vfs#13` — FUSE writeback cache and the write acknowledgement contract · updated 2026-12-29
-- NEW `Solizardking/crust-svm#7` — [Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplic · updated 2026-12-29
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-29
+- NEW `zen8labs/Credenza#4` — [Bounty $0] List GameCube .dol homebrew in the library · $0 · updated 2026-12-30
+- `hanzoai/mcp#47` — [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu) · updated 2026-12-30
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4627` — [Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] K · $100 · updated 2026-12-30
+- `zhangjiayang6835-cyber/bounty-plaza#4635` — [Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] K · $100 · updated 2026-12-30
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4636` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutor · $25 · updated 2026-12-30
+- NEW `SPLURT-Station/S.P.L.U.R.T-tg#1492` — [BOUNTY] Suggestion #1383 · updated 2026-12-30
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-30
+- NEW `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-30
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
-- NEW [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
+- [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
 - [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `Solizardking/Crust#813` — [Crust DeFAI bounty] DEFAI-03: Raydium and Orca farm discovery and provenance (0 · score 4 (uncontested, fresh)
-2. `hanzoai/vfs#13` — FUSE writeback cache and the write acknowledgement contract · score 4 (uncontested, fresh)
-3. `hanzoai/mcp#47` — [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu) · score 4 (2 rivals, skill fit, fresh)
+1. `zen8labs/Credenza#4` — [Bounty $0] List GameCube .dol homebrew in the library · $0 · score 4 (uncontested, fresh)
+2. `hanzoai/mcp#47` — [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu) · score 4 (2 rivals, skill fit, fresh)
+3. `zhangjiayang6835-cyber/bounty-plaza#4627` — [Bounty] [BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] K · $100 · score 4 (1 rival, $100, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
