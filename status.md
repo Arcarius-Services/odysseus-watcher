@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-31T00:01:39.570Z (UTC), on GitHub Actions._
+_Last run: 2026-12-31T06:04:57.473Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,21 +14,21 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
+- `mergeos-bounties/mergeos#64` — [300 MRG per PR] Test submitted PRs and verify bounty evidence · updated 2026-12-31
+- `hanzoai/research#9` — Community bounty: World-model and continual-learning literature review · updated 2026-12-31
+- `INDIGOAZUL/la-tanda-web#450` — [BUG] Install banner covers the header on Android and comes back after closing · updated 2026-12-31
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2026-12-31
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-31
+- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-31
 - `hanzoai/ml#41` — Kernel laboratory: automatic shape-specialised tuning for CUDA, HIP and Metal · updated 2026-12-31
-- NEW `INDIGOAZUL/la-tanda-web#450` — [BUG] Install banner covers the header on Android and comes back after closing · updated 2026-12-30
 - `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2026-12-30
-- NEW `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-30
-- NEW `hanzoai/engine#66` — Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side) · updated 2026-12-30
-- NEW `hanzoai/engine#52` — Long-context cache selection: retrieval heads vs streaming heads · updated 2026-12-30
-- NEW `Spectral-Finance/lux#67` — Telegram Analytics and Monitoring ($1,200) · $1,200 · updated 2026-12-30
-- NEW `Spectral-Finance/lux#65` — Telegram Group Management ($1,800) · $1,800 · updated 2026-12-30
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
-## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
+## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- NEW [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
 - [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
-- [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
-- [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
+- NEW [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
+- NEW [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
 ## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
@@ -36,8 +36,8 @@ _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
 1. `INDIGOAZUL/la-tanda-web#450` — [BUG] Install banner covers the header on Android and comes back after closing · score 4 (uncontested, fresh)
-2. `hanzoai/engine#66` — Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side) · score 4 (uncontested, fresh)
-3. `hanzoai/engine#52` — Long-context cache selection: retrieval heads vs streaming heads · score 4 (uncontested, fresh)
+2. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+3. `hanzoai/engine#66` — Proof of AI: CPU-verifiable GPU matrix products (Hanzo execution side) · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
