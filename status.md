@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-31T14:21:20.763Z (UTC), on GitHub Actions._
+_Last run: 2026-12-31T21:01:21.020Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `relayhop/sn-monetization-runtime#1515` — [radar] SN open bounty 2026-12-31T14:19 · updated 2026-12-31
-- NEW `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · updated 2026-12-31
-- NEW `fengking-li/group-buying-data-monitor#1` — 🔥 悬赏¥3000：开发团购+外卖实时自动数据监测系统（OpenClaw + Skills） · updated 2026-12-31
-- NEW `illbnm/homelab-stack#7` — [BOUNTY $130] Home Automation — Home Assistant + Node-RED + Zigbee2MQTT · $130 · updated 2026-12-31
-- NEW `illbnm/homelab-stack#5` — [BOUNTY $170] Productivity Stack — Gitea + Vaultwarden + Outline + BookStack · $170 · updated 2026-12-31
-- NEW `illbnm/homelab-stack#4` — [BOUNTY $140] Network Stack — AdGuard Home + WireGuard + Nginx Proxy Manager · $140 · updated 2026-12-31
-- NEW `illbnm/homelab-stack#3` — [BOUNTY $150] Storage Stack — Nextcloud + MinIO + FileBrowser · $150 · updated 2026-12-31
-- NEW `illbnm/homelab-stack#2` — [BOUNTY $160] Media Stack — Jellyfin + Sonarr + Radarr + qBittorrent · $160 · updated 2026-12-31
+- NEW `riverside-pirates/shipyard#22` — Add one problem you hit to Troubleshooting · updated 2026-12-31
+- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-31
+- `Solizardking/crust-svm#7` — [Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplic · updated 2026-12-31
+- NEW `relayhop/sn-monetization-runtime#1516` — [radar] SN open bounty 2026-12-31T18:36 · updated 2026-12-31
+- NEW `fyne-io/fyne#142` — Add drag and drop support · updated 2026-12-31
+- NEW `SecureBananaLabs/bug-bounty#1735` — Bug: Rate limiter should count malformed JSON before body parsing · updated 2026-12-31
+- NEW `SecureBananaLabs/bug-bounty#1739` — Bug: Proposal creation accepts records missing estimated duration · updated 2026-12-31
+- `Spectral-Finance/lux#65` — Telegram Group Management ($1,800) · $1,800 · updated 2026-12-31
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `illbnm/homelab-stack#7` — [BOUNTY $130] Home Automation — Home Assistant + Node-RED + Zigbee2MQTT · $130 · score 6 (2 rivals, $130, skill fit, fresh)
-2. `relayhop/sn-monetization-runtime#1515` — [radar] SN open bounty 2026-12-31T14:19 · score 4 (uncontested, fresh)
-3. `hanzoai/research#7` — Community bounty: Continual learning and test-time adaptation evaluation · score 4 (2 rivals, skill fit, fresh)
+1. `riverside-pirates/shipyard#22` — Add one problem you hit to Troubleshooting · score 4 (uncontested, fresh)
+2. `relayhop/sn-monetization-runtime#1516` — [radar] SN open bounty 2026-12-31T18:36 · score 4 (uncontested, fresh)
+3. `SPLURT-Station/S.P.L.U.R.T-tg#1492` — [BOUNTY] Suggestion #1383 · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
