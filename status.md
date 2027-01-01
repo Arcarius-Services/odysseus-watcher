@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2027-01-01T01:52:40.460Z (UTC), on GitHub Actions._
+_Last run: 2027-01-01T09:39:31.067Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2027-01-01
-- NEW `hanzoai/chat#3` — [Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming  · updated 2027-01-01
-- NEW `relayhop/sn-monetization-runtime#1517` — [radar] SN open bounty 2027-01-01T00:18 · updated 2027-01-01
-- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-31
-- `hanzoai/mcp#47` — [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu) · updated 2026-12-31
-- NEW `hanzoai/mcp#44` — Agent-computer interface optimization (SWE-agent) · updated 2026-12-31
-- NEW `microg/GmsCore#2843` — [BOUNTY] WearOS Support [$2340] · $2340 · updated 2026-12-31
-- NEW `Scottcjn/rustchain-bounties#1618` — [EASY BOUNTY: 1 RTC] Report any accessibility issue in BoTTube UI · updated 2026-12-31
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2027-01-01
+- NEW `hanzoai/engine#59` — Native sparse attention and multi-head latent attention · updated 2027-01-01
+- `Scottcjn/rustchain-bounties#1618` — [EASY BOUNTY: 1 RTC] Report any accessibility issue in BoTTube UI · updated 2027-01-01
+- NEW `relayhop/sn-monetization-runtime#1518` — [radar] SN open bounty 2027-01-01T08:04 · updated 2027-01-01
+- NEW `hanzoai/engine#91` — Incremental GPU checkpointing for paused jobs (GCR) · updated 2027-01-01
+- NEW `hanzoai/engine#61` — Power-aware inference: DVFS and thermal stability policy · updated 2027-01-01
+- NEW `zhangjiayang6835-cyber/bounty-plaza#4634` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — de · $25 · updated 2027-01-01
+- `zhangjiayang6835-cyber/bounty-plaza#4636` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutor · $25 · updated 2027-01-01
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,13 +31,13 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `hanzoai/mcp#44` — Agent-computer interface optimization (SWE-agent) · score 6 (uncontested, skill fit, fresh)
-2. `relayhop/sn-monetization-runtime#1517` — [radar] SN open bounty 2027-01-01T00:18 · score 4 (uncontested, fresh)
-3. `hanzoai/mcp#47` — [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu) · score 4 (2 rivals, skill fit, fresh)
+1. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+2. `relayhop/sn-monetization-runtime#1518` — [radar] SN open bounty 2027-01-01T08:04 · score 4 (uncontested, fresh)
+3. `hanzoai/engine#61` — Power-aware inference: DVFS and thermal stability policy · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
