@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2026-12-31T21:01:21.020Z (UTC), on GitHub Actions._
+_Last run: 2027-01-01T01:52:40.460Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `riverside-pirates/shipyard#22` — Add one problem you hit to Troubleshooting · updated 2026-12-31
-- `siccfo/sic-escrow#111` — Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent f · updated 2026-12-31
-- `Solizardking/crust-svm#7` — [Bounty][Round 2] Close one core PR #2 limit (optimizer speedup, u128, or duplic · updated 2026-12-31
-- NEW `relayhop/sn-monetization-runtime#1516` — [radar] SN open bounty 2026-12-31T18:36 · updated 2026-12-31
-- NEW `fyne-io/fyne#142` — Add drag and drop support · updated 2026-12-31
-- NEW `SecureBananaLabs/bug-bounty#1735` — Bug: Rate limiter should count malformed JSON before body parsing · updated 2026-12-31
-- NEW `SecureBananaLabs/bug-bounty#1739` — Bug: Proposal creation accepts records missing estimated duration · updated 2026-12-31
-- `Spectral-Finance/lux#65` — Telegram Group Management ($1,800) · $1,800 · updated 2026-12-31
+- `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2027-01-01
+- NEW `hanzoai/chat#3` — [Intern] Static SPA build against local `hanzoai/engine` + Playwright streaming  · updated 2027-01-01
+- NEW `relayhop/sn-monetization-runtime#1517` — [radar] SN open bounty 2027-01-01T00:18 · updated 2027-01-01
+- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2026-12-31
+- `hanzoai/mcp#47` — [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu) · updated 2026-12-31
+- NEW `hanzoai/mcp#44` — Agent-computer interface optimization (SWE-agent) · updated 2026-12-31
+- NEW `microg/GmsCore#2843` — [BOUNTY] WearOS Support [$2340] · $2340 · updated 2026-12-31
+- NEW `Scottcjn/rustchain-bounties#1618` — [EASY BOUNTY: 1 RTC] Report any accessibility issue in BoTTube UI · updated 2026-12-31
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `riverside-pirates/shipyard#22` — Add one problem you hit to Troubleshooting · score 4 (uncontested, fresh)
-2. `relayhop/sn-monetization-runtime#1516` — [radar] SN open bounty 2026-12-31T18:36 · score 4 (uncontested, fresh)
-3. `SPLURT-Station/S.P.L.U.R.T-tg#1492` — [BOUNTY] Suggestion #1383 · score 4 (uncontested, fresh)
+1. `hanzoai/mcp#44` — Agent-computer interface optimization (SWE-agent) · score 6 (uncontested, skill fit, fresh)
+2. `relayhop/sn-monetization-runtime#1517` — [radar] SN open bounty 2027-01-01T00:18 · score 4 (uncontested, fresh)
+3. `hanzoai/mcp#47` — [Bounty #33] Risky-tool simulation · agents / mcp (ToolEmu) · score 4 (2 rivals, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
