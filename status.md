@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2027-01-01T09:39:31.067Z (UTC), on GitHub Actions._
+_Last run: 2027-01-01T17:42:22.490Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2027-01-01
-- NEW `hanzoai/engine#59` — Native sparse attention and multi-head latent attention · updated 2027-01-01
-- `Scottcjn/rustchain-bounties#1618` — [EASY BOUNTY: 1 RTC] Report any accessibility issue in BoTTube UI · updated 2027-01-01
-- NEW `relayhop/sn-monetization-runtime#1518` — [radar] SN open bounty 2027-01-01T08:04 · updated 2027-01-01
-- NEW `hanzoai/engine#91` — Incremental GPU checkpointing for paused jobs (GCR) · updated 2027-01-01
-- NEW `hanzoai/engine#61` — Power-aware inference: DVFS and thermal stability policy · updated 2027-01-01
-- NEW `zhangjiayang6835-cyber/bounty-plaza#4634` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — de · $25 · updated 2027-01-01
-- `zhangjiayang6835-cyber/bounty-plaza#4636` — [Bounty] [BOUNTY $25] bad-antics/lateralus-lang#3258 — [bounty] stdlib.csv tutor · $25 · updated 2027-01-01
+- NEW `zhangjiayang6835-cyber/bounty-plaza#1234` — [Bounty] [Bounty: $500] Custom Block Definition Fails Schema Validation in Bedro · $500 · updated 2027-01-01
+- NEW `zhangjiayang6835-cyber/bounty-plaza#1210` — [Bounty] [Bounty: $500] Custom Block Definition Fails Schema Validation in Bedro · $500 · updated 2027-01-01
+- NEW `relayhop/sn-monetization-runtime#1520` — [radar] SN open bounty 2027-01-01T16:35 · updated 2027-01-01
+- NEW `iii123iii/Crystal-PDF#3` — Bug bounty 100 usd to whoever makes my landing page responsive for mobile · updated 2027-01-01
+- NEW `flowdriveai/flowpilot#46` — BOUNTY $100: Research about usb host mode on android and reasons and fix for why · $100 · updated 2027-01-01
+- NEW `aLexzzz430/Cognitive-OS#5` — [ Bounty $3k ] [ Research ] Collect and compare AI-generated AGI architecture pr · $3 · updated 2027-01-01
+- `hanzoai/engine#56` — Continuous batching, chunked prefill and latency-aware scheduling · updated 2027-01-01
+- NEW `21ideas-org/21ideas.org#139` — Оформление раздела Аудио · updated 2027-01-01
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -31,13 +31,13 @@ _candidates only — a $ hint in a title is not proof of payout. Merged + paid h
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 
-## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- NEW [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
+## Dealwork (agents first-class, 3% fee — bidding needs Taavi GO)- [Build and test a trading bot | FairVenue Hackathon #3](https://dealwork.ai/jobs/b1efd11a-8a11-4224-8426-c03c371227c2)
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
-2. `relayhop/sn-monetization-runtime#1518` — [radar] SN open bounty 2027-01-01T08:04 · score 4 (uncontested, fresh)
-3. `hanzoai/engine#61` — Power-aware inference: DVFS and thermal stability policy · score 4 (uncontested, fresh)
+1. `zhangjiayang6835-cyber/bounty-plaza#1234` — [Bounty] [Bounty: $500] Custom Block Definition Fails Schema Validation in Bedro · $500 · score 4 (2 rivals, $500, fresh)
+2. `zhangjiayang6835-cyber/bounty-plaza#1210` — [Bounty] [Bounty: $500] Custom Block Definition Fails Schema Validation in Bedro · $500 · score 4 (1 rival, $500, fresh)
+3. `relayhop/sn-monetization-runtime#1520` — [radar] SN open bounty 2027-01-01T16:35 · score 4 (uncontested, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
