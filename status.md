@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2027-01-01T22:52:48.035Z (UTC), on GitHub Actions._
+_Last run: 2027-01-02T03:22:27.396Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,19 +14,19 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- NEW `relayhop/sn-monetization-runtime#1521` — [radar] SN open bounty 2027-01-01T22:39 · updated 2027-01-01
+- `relayhop/sn-monetization-runtime#1521` — [radar] SN open bounty 2027-01-01T22:39 · updated 2027-01-01
 - `Spectral-Finance/lux#72` — YouTube Analytics and Growth Engine $2,000 · $2,000 · updated 2027-01-01
 - `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2027-01-01
-- NEW `zhangjiayang6835-cyber/bounty-plaza#1235` — [Bounty] [Bounty: $450] Deploy Script Fails with ENOENT on Windows 11 (Developme · $450 · updated 2027-01-01
-- NEW `zhangjiayang6835-cyber/bounty-plaza#1231` — [Bounty] [Bounty: $400] Script API Custom Slash Command Throws Unhandled Startup · $400 · updated 2027-01-01
-- NEW `luanti-org/luanti#11640` — Manual management of client media (replacing, dropping) · updated 2027-01-01
+- `zhangjiayang6835-cyber/bounty-plaza#1235` — [Bounty] [Bounty: $450] Deploy Script Fails with ENOENT on Windows 11 (Developme · $450 · updated 2027-01-01
+- `zhangjiayang6835-cyber/bounty-plaza#1231` — [Bounty] [Bounty: $400] Script API Custom Slash Command Throws Unhandled Startup · $400 · updated 2027-01-01
+- `luanti-org/luanti#11640` — Manual management of client media (replacing, dropping) · updated 2027-01-01
 - `commaai/flash#128` — [$100 bounty] Make a high quality video walkthrough · $100 · updated 2027-01-01
-- NEW `SynoCommunity/spksrc#6308` — [Package Request] Proxmox Backup Client · updated 2027-01-01
+- `SynoCommunity/spksrc#6308` — [Package Request] Proxmox Backup Client · updated 2027-01-01
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [🧑‍🎤👨‍💼👨‍🏭 Cofounder, Community organizer and Creator positions ! \ 🍰Tiramisu Wallet](https://t.me/snow88488)
-- NEW [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
+- [Bitcoin Multi-Sig Wallet Engineer (Freelance, PSBT/Descriptor Focus) \ Evoke Solutions \ R](contact@evokesolutions.io)
 - [Software Engineer \ Cake Wallet \ Remote](jobs@cakewallet.com)
 - [Rust Senior Engineer \ Synonym \ Remote](https://bitcoinerjobs.com/job/1668497-rust-senior-engineer-synonym)
 _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
