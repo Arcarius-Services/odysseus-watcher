@@ -1,6 +1,6 @@
 # Odysseus earning status
 
-_Last run: 2027-01-02T03:22:27.396Z (UTC), on GitHub Actions._
+_Last run: 2027-01-02T10:47:20.312Z (UTC), on GitHub Actions._
 
 ## Wallet — real earnings land here
 - **Base USDC** `0x183b0526dc7fd5084b8ca05fec4f358859e7a4ff`: **2.003453**
@@ -14,14 +14,14 @@ _none open right now_
 
 
 ## Bounty candidates (GitHub — verify payment evidence before any work)
-- `relayhop/sn-monetization-runtime#1521` — [radar] SN open bounty 2027-01-01T22:39 · updated 2027-01-01
-- `Spectral-Finance/lux#72` — YouTube Analytics and Growth Engine $2,000 · $2,000 · updated 2027-01-01
-- `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2027-01-01
-- `zhangjiayang6835-cyber/bounty-plaza#1235` — [Bounty] [Bounty: $450] Deploy Script Fails with ENOENT on Windows 11 (Developme · $450 · updated 2027-01-01
-- `zhangjiayang6835-cyber/bounty-plaza#1231` — [Bounty] [Bounty: $400] Script API Custom Slash Command Throws Unhandled Startup · $400 · updated 2027-01-01
-- `luanti-org/luanti#11640` — Manual management of client media (replacing, dropping) · updated 2027-01-01
-- `commaai/flash#128` — [$100 bounty] Make a high quality video walkthrough · $100 · updated 2027-01-01
-- `SynoCommunity/spksrc#6308` — [Package Request] Proxmox Backup Client · updated 2027-01-01
+- NEW `shanalikhan/code-settings-sync#508` — Compare Local & Gist Settings | Show & upload only changes  · updated 2027-01-02
+- NEW `shanalikhan/code-settings-sync#413` — Suggestion: Allow upload to repository · updated 2027-01-02
+- NEW `shanalikhan/code-settings-sync#143` — Considering disabled extensions · updated 2027-01-02
+- `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · updated 2027-01-02
+- `prasenjeet-symon/shipli-ai#2` — Create a logo for Shipli · updated 2027-01-02
+- `claude-builders-bounty/claude-builders-bounty#1` — [BOUNTY $50] SKILL: Generate a structured CHANGELOG from git history · $50 · updated 2027-01-02
+- `fengking-li/group-buying-data-monitor#1` — 🔥 悬赏¥3000：开发团购+外卖实时自动数据监测系统（OpenClaw + Skills） · updated 2027-01-02
+- NEW `odiseo159-beep/mergit#50` — Rules for bounty suggestions, as pure functions · updated 2027-01-02
 _candidates only — a $ hint in a title is not proof of payout. Merged + paid history required._
 
 ## Sats waters (Stacker News ~bounty/~jobs — needs Taavi Lightning wallet to receive)- [Marketing Lead \ Cake Wallet \ Remote](jobs@cakewallet.com)
@@ -35,9 +35,9 @@ _sats pay over Lightning — no Lightning wallet, no landing. Candidates only._
 _read-only watch — registration + bids wait for GO._
 
 ## Sniper picks (receptivity-ranked: uncontested + paid-proof-shaped + skill fit)
-1. `luanti-org/luanti#11640` — Manual management of client media (replacing, dropping) · score 6 (uncontested, skill fit, fresh)
-2. `SynoCommunity/spksrc#6308` — [Package Request] Proxmox Backup Client · score 6 (uncontested, skill fit, fresh)
-3. `relayhop/sn-monetization-runtime#1521` — [radar] SN open bounty 2027-01-01T22:39 · score 4 (uncontested, fresh)
+1. `XHToken/spark-ace-harness#7` — HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑 · score 4 (2 rivals, skill fit, fresh)
+2. `fengking-li/group-buying-data-monitor#1` — 🔥 悬赏¥3000：开发团购+外卖实时自动数据监测系统（OpenClaw + Skills） · score 4 (1 rival, skill fit, fresh)
+3. `odiseo159-beep/mergit#51` — The action that checks each suggestion · score 4 (1 rival, skill fit, fresh)
 
 ## High grounds (Immunefi $10k+ — watching is free, hunting needs audit skill + KYC)
 - [GMX](https://immunefi.com/bounty/gmx) — max $5,000,000  · since 2021-10-20
